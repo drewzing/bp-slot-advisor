@@ -1,7 +1,7 @@
 # Slot Machine Optimal Strategy
 
 ## Headline numbers
-| Play style | Expected gold per spin (after costs) |
+| Play style | Average payout per spin (after costs) |
 |---|---|
 | Optimal rerolls, 3 per spin | **+0.43** |
 | Optimal rerolls, 5 per spin | **+0.80** |
@@ -18,18 +18,30 @@ Under optimal play, a spin uses 0.85 rerolls on average. Reroll mechanics change
 - 4 crowns pay 100.
 
 ## Useful Generalizations
-Each reroll costs 1 gold, so a reroll has to raise expected payout by more than 1. The table below holds for almost every hand. When a case is close, check `slot_policy_full.csv`.
+Each reroll costs 1 gold, so a reroll has to raise average payout by more than 1. The table below holds for almost every hand. When a case is close, check `slot_policy_full.csv`.
 1. **3 crowns: always reroll the fourth slot,** even with only 1 reroll left. The fourth slot has an 8% chance at 100 gold, so each try is worth about +7 gold. This holds even when the fourth slot is a clover paying 10, as long as 2 or more rerolls remain.
 2. **Snake killing a paying hand: reroll the snake.** Three coins plus a snake currently pays 0. Rerolling the snake gets the hand back to about 3.
 3. **Stop on any paying hand of 3 to 6 gold.** Three coins plus a blank, four coins, three coins plus a 2x, and three triples plus a 2x are all stops. Rerolling can't add enough to cover the 1 gold cost.
 4. **Three triple coins (9 gold): reroll the fourth slot with 2 or more rerolls left. Stop with 1 left.** That is a 10% chance at 15 and a 10% chance at 18.
-5. **Clover in hand: reroll junk with 2 or more rerolls left.** Hunting for a second clover or a 2x is worth it while you have extra tries.
+5. **Clover in hand: reroll filler for a 2x or second clover with 2 or more rerolls left. Cash out with 1 left.** See "Clover: reroll for 2x?" below.
 6. **With a net, a snake helps.** In coin, blank, 2x, net, the best play rerolls the blank to chase a snake, since a netted snake with 2x pays 6.
 7. **Two of a kind (coins, triples, crowns): chase only with 2 or more rerolls, and only slightly.** These are close to break-even (+0.1 to +0.4 gold).
 8. **Dead hands with no pairs or crowns: stop.** Four blanks, one lone snake, or 2x with nothing else all lose more by rerolling than by walking away.
 
+## Clover: reroll for 2x?
+Yes, with 2 or more rerolls left. Each 2x doubles the clover's 10. Reroll a filler slot (blank, coin, crown), never the clover or a 2x you already have. With 1 left, cash out. The snake zeroes out our run, so it is never worth risking a non-snake hand with 1 reroll remaining.
+
+| Hand | 3 rerolls left | 2 left | 1 left |
+|---|---|---|---|
+| clover blank blank blank | reroll blank (10.29) | reroll blank (10.03) | stop (10) |
+| clover 2x blank blank | reroll blank (22.71) | reroll blank (21.19) | stop (20) |
+| clover 2x 2x blank | reroll blank (46.37) | reroll blank (43.34) | stop (40) |
+| clover 2x 2x 2x | stop (80) | stop (80) | stop (80) |
+| clover clover blank blank | reroll blank (22.44) | reroll blank (21.07) | stop (20) |
+| clover snake blank blank | reroll snake (10.29) | reroll snake (10.03) | reroll snake (9.10) |
+
 ## Key cases
-EV is the expected gold collected from this point, after subtracting future reroll costs.
+EV is the average payout collected from this point, after subtracting future reroll costs.
 
 | Hand | 3 rerolls left | 2 left | 1 left |
 |---|---|---|---|

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Slot reroll advisor</title>
+<title>Blue Prince Casino Advisor</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -75,11 +75,6 @@
   .verdict .label { font-size: 14px; color: var(--text2); margin: 0; }
   .verdict .action { font-size: 30px; font-weight: 700; margin: 2px 0 0; }
   .verdict .note { margin: 8px 0 0; color: var(--text3); }
-  .plan { margin: 12px 0 0; padding: 0; list-style: none; }
-  .plan li { display: flex; gap: 10px; align-items: center; padding: 6px 0; border-top: 1px solid #55606a; }
-  .plan .icons { display: flex; gap: 3px; flex: 0 0 auto; }
-  .plan .icons img { width: 28px; height: 28px; object-fit: contain; background: var(--reel); border-radius: 4px; padding: 2px; }
-  .plan .when { color: var(--text2); }
 
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
   .stat { background: var(--surface); border-radius: 10px; padding: 12px; }
@@ -93,14 +88,39 @@
   td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   tr.best td { color: var(--pop); font-weight: 700; }
 
-  details { margin-top: 32px; background: var(--surface); border-radius: 10px; padding: 12px 16px; }
-  summary { cursor: pointer; font-weight: 600; }
-  details ul { color: var(--text3); padding-left: 20px; }
   footer { max-width: 800px; margin: 0 auto; padding: 0 16px 32px; font-size: 13px; color: var(--text2); }
+
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid #55606a; margin: 12px 0 20px; }
+  .tabs [role="tab"] {
+    font: inherit; font-size: 16px; padding: 10px 18px; min-height: 44px; cursor: pointer;
+    background: transparent; color: var(--text3); border: 0; border-bottom: 3px solid transparent;
+    margin-bottom: -1px;
+  }
+  .tabs [role="tab"]:hover { color: var(--pop-hover); }
+  .tabs [role="tab"][aria-selected="true"] { color: var(--text); border-bottom-color: var(--pop); font-weight: 700; }
+  .tabs [role="tab"]:focus-visible { outline: 3px solid var(--pop); outline-offset: -3px; }
+
+  #panel-home h2:first-of-type { margin-top: 24px; }
+  #panel-home ol, #panel-home ul.rules { padding-left: 22px; }
+  #panel-home li { margin: 6px 0; }
+  #panel-home a { color: var(--text2); }
+  .subtitle { color: var(--text2); margin: 0 0 4px; }
+  .terms { border: 1px solid #55606a; }
+  .terms th { width: 9.5em; vertical-align: top; font-weight: 700; }
+  .terms td { vertical-align: top; }
+  #panel-home .thumbs > li { margin: 0 0 24px; }
+  .thumbs p { margin: 0 0 8px; }
+  .thumbs .cases { table-layout: fixed; }
+  .thumbs .cases th:first-child { width: 132px; }
+  .scroll { overflow-x: auto; }
+  .cases td { vertical-align: middle; }
+  .cases .icons { display: flex; gap: 3px; }
+  .cases .icons img { width: 24px; height: 24px; object-fit: contain; background: var(--reel); border-radius: 4px; padding: 2px; }
 
   .jump { display: none; }
 
   @media (max-width: 600px) {
+    .terms th { width: 5.5em; }
     /* One slot per row: small face on the left, 44px+ symbol buttons on the right. */
     .reels { grid-template-columns: 1fr; gap: 8px; }
     .reel {
@@ -116,6 +136,9 @@
     .tag { grid-area: tag; }
     .tag:empty { display: none; }
     .stats { grid-template-columns: 1fr; }
+    .cases th, .cases td { padding: 6px; font-size: 15px; }
+    .cases .icons { flex-wrap: wrap; width: 51px; }
+    .thumbs .cases th:first-child { width: 64px; }
     .verdict .action { font-size: 24px; }
 
     /* Best move stays on screen while the full verdict is scrolled away. */
@@ -133,10 +156,66 @@
 </head>
 <body>
 <main>
-  <h1>Slot reroll advisor</h1>
-  <p class="lede">Pick the symbol in each slot and the rerolls you have left. The page shows the move with the highest expected gold.</p>
-  <ul class="machines" id="machines" aria-label="Expected gold per spin"></ul>
+  <h1>Blue Prince Casino Advisor</h1>
+  <p class="subtitle">Best move advisor for the Casino's slot machine in the game <em>Blue Prince</em></p>
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" id="tab-home" data-tab="home" aria-controls="panel-home">Home</button>
+    <button type="button" role="tab" id="tab-advisor" data-tab="advisor" aria-controls="panel-advisor">Advisor</button>
+  </div>
+
+  <section id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+  <h2>Terms</h2>
+  <table class="terms">
+    <tbody>
+      <tr><th scope="row">Hand</th><td>The 4 symbols showing on the machine.</td></tr>
+      <tr><th scope="row">Spin</th><td>Costs 1 gold and sets all 4 slots.</td></tr>
+      <tr><th scope="row">Reroll</th><td>Re-spins one slot for 1 gold. A machine gives 3 or 5 per spin.</td></tr>
+      <tr><th scope="row">Cash out</th><td>Stop and collect what the hand pays.</td></tr>
+      <tr><th scope="row">Filler</th><td>A slot that adds nothing to the payout: a blank, or a coin or crown outside a set.</td></tr>
+      <tr><th scope="row">Average payout</th><td>The average gold from this point with optimal play, after future reroll costs. It leaves out the 1 gold already spent on the spin.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>How the machine pays</h2>
+  <ul class="rules">
+    <li>Coins pay for exactly 3 or 4 of one kind: single 3 / 5, triple 9 / 15. Single and triple coins do not mix.</li>
+    <li>Each clover pays 10. Each 2x doubles coin, clover and net payouts (x2, x4, x8). 2x alone pays 0.</li>
+    <li>A snake without a net zeroes the spin. One net cancels every snake and pays 3 per snake. Extra nets add nothing.</li>
+    <li>Four crowns pay 100.</li>
+    <li>Odds per slot: coin 30%, blank 27%, triple coin 10%, 2x 10%, snake 10%, crown 8%, net 4%, clover 1%.</li>
+  </ul>
+
+  <h2>Is the machine net positive?</h2>
+  <ul class="machines" id="machines" aria-label="Average payout per spin"></ul>
   <p class="machines-note" id="machines-note"></p>
+
+  <h2>Rules of thumb</h2>
+  <p>A reroll costs 1 gold, so it has to raise average payout by more than 1. Each table shows the best move with 3, 2 or 1 rerolls left, with average payout in brackets.</p>
+  <ol class="thumbs">
+    <li><p><strong>3 crowns: reroll the fourth slot, even with 1 left.</strong> An 8% shot at 100 gold is worth about +7 per try. With 1 left, a clover in the fourth slot is worth keeping.</p>
+      <div class="scroll"><table class="cases" data-hands="crown crown crown blank; crown crown crown clover"></table></div></li>
+    <li><p><strong>A snake kills the hand: reroll the snake.</strong> Three coins and a snake pay 0.</p>
+      <div class="scroll"><table class="cases" data-hands="coin coin coin snake"></table></div></li>
+    <li><p><strong>Cash out a hand paying 3 to 6.</strong> A reroll can't add enough to cover its 1 gold.</p>
+      <div class="scroll"><table class="cases" data-hands="coin coin coin blank; coin coin coin 2x"></table></div></li>
+    <li><p><strong>3 triple coins: reroll the fourth slot with 2 or more left; cash out with 1 left.</strong> With a 2x it pays 18: cash out.</p>
+      <div class="scroll"><table class="cases" data-hands="triple triple triple blank; triple triple triple 2x"></table></div></li>
+    <li><p><strong>Clover: reroll filler for a 2x with 2 or more left; cash out with 1 left.</strong> Each 2x doubles the clover's 10. Never reroll the clover or a 2x you have. The snake zeroes out our run, so it is never worth risking a non-snake hand with 1 reroll remaining.</p>
+      <div class="scroll"><table class="cases" data-hands="clover blank blank blank; clover 2x blank blank; clover 2x 2x blank; clover 2x 2x 2x; clover clover blank blank; clover snake blank blank"></table></div></li>
+    <li><p><strong>With a net, chase a snake.</strong> A netted snake pays 3, doubled by any 2x.</p>
+      <div class="scroll"><table class="cases" data-hands="coin blank 2x net"></table></div></li>
+    <li><p><strong>A pair: chase only with 2 or more left.</strong> The gain is small.</p>
+      <div class="scroll"><table class="cases" data-hands="coin coin blank blank; crown crown blank blank"></table></div></li>
+    <li><p><strong>Nothing paying and no pair: cash out.</strong></p>
+      <div class="scroll"><table class="cases" data-hands="blank blank blank blank; snake blank blank blank; 2x blank blank blank"></table></div></li>
+  </ol>
+
+  <h2>About</h2>
+  <p>Fan-made; not affiliated with Dogubomb or Raw Fury. Source, solver and the full policy table: <a href="https://github.com/drewzing/bp-slot-advisor">github.com/drewzing/bp-slot-advisor</a>.</p>
+  </section>
+
+  <section id="panel-advisor" role="tabpanel" aria-labelledby="tab-advisor" hidden>
+  <p class="lede">Pick the symbol in each slot and the rerolls you have left. The page shows the move with the highest average payout.</p>
 
   <section aria-label="Slots">
     <div class="reels" id="reels"></div>
@@ -154,35 +233,21 @@
     <div class="verdict" id="verdict">
       <p class="label">Best move</p>
       <p class="action" id="action" aria-live="polite" aria-atomic="true">Cash out</p>
-      <ul class="plan" id="plan"></ul>
       <p class="note" id="note" aria-live="polite" aria-atomic="true"></p>
     </div>
     <div class="stats">
-      <div class="stat"><div class="k">Pays if you cash out now</div><div class="v" id="now">0</div></div>
-      <div class="stat"><div class="k">Expected gold with best play</div><div class="v" id="best">0</div></div>
-      <div class="stat"><div class="k">Gain over cashing out</div><div class="v" id="gain">0</div></div>
+      <div class="stat"><div class="k">Current Payout</div><div class="v" id="now">0</div></div>
+      <div class="stat"><div class="k">Average Payout with Optimal Play</div><div class="v" id="best">0</div></div>
+      <div class="stat"><div class="k">&Delta; Payout</div><div class="v" id="gain">0</div></div>
     </div>
   </section>
 
   <h2>Every option, ranked</h2>
   <table>
-    <thead><tr><th>Option</th><th class="num">Expected gold</th><th class="num">vs. best</th></tr></thead>
+    <thead><tr><th>Option</th><th class="num">Average payout</th><th class="num">&Delta;</th></tr></thead>
     <tbody id="opts"></tbody>
   </table>
-
-  <details>
-    <summary>Rules this advisor uses</summary>
-    <ul>
-      <li>Each reroll changes one slot and costs 1 gold. The game gives 3 per spin. This page handles 1 to 5 rerolls left. You can cash out at any time.</li>
-      <li>Expected gold counts what the spin pays out minus the cost of any further rerolls. It leaves out the 1 gold already spent on the spin.</li>
-      <li>Coins pay for exactly 3 or 4 of one kind: single 3 / 5, triple 9 / 15. Single and triple coins do not mix.</li>
-      <li>Each clover pays 10. Each 2x doubles coin, clover and net payouts (x2, x4, x8). 2x alone pays 0.</li>
-      <li>A snake without a net zeroes the spin. One net cancels every snake and pays 3 per snake. Extra nets add nothing.</li>
-      <li>Four crowns pay 100.</li>
-      <li>When a reroll and cashing out have the same expected gold, the page recommends the reroll.</li>
-      <li>Odds per slot: coin 30%, blank 27%, triple coin 10%, 2x 10%, snake 10%, crown 8%, net 4%, clover 1%.</li>
-    </ul>
-  </details>
+  </section>
 </main>
 <a class="jump" id="jump" href="#verdict" hidden><span class="k">Best move:</span> <span id="jump-action">Cash out</span></a>
 <footer>Symbol artwork is from Blue Prince, developed by Dogubomb and published by Raw Fury. Used for illustrative and informational purposes.</footer>
@@ -244,7 +309,7 @@ function options(hand, r) {
   });
 }
 
-// Expected gold per spin with best play: every 4-slot result, weighted by its odds,
+// Average payout per spin with best play: every 4-slot result, weighted by its odds,
 // minus the spin cost. Reroll costs are already inside value().
 function spinEV(maxRerolls) {
   let ev = 0;
@@ -254,49 +319,6 @@ function spinEV(maxRerolls) {
   };
   go([], 1);
   return ev - SPIN_COST;
-}
-
-// ---------- Plan: what to do after the reroll lands ----------
-// For each symbol the target slot could land on, and each reroll count left
-// afterwards, find the next move: cash out, reroll the same slot, or reroll another slot.
-function nextMove(hand, k, slot) {
-  if (k === 0) return "cash";
-  const best = options(hand, k)[0];
-  if (best.act === "stop") return "cash";
-  if (hand[slot] === best.act) return "same";
-  return "slot" + hand.indexOf(best.act);
-}
-function buildPlan(hand, r, t) {
-  const groups = new Map();  // instruction text -> symbols
-  const after = r - 1;
-  for (const s of SYMS) {
-    const h = [...hand]; h[t] = s.id;
-    const moves = [];
-    for (let k = after; k >= 0; k--) moves.push({ k, m: nextMove(h, k, t) });
-    const live = moves.filter(x => x.k >= 1).map(x => x.m);
-    let text;
-    if (after === 0 || live.every(m => m === "cash")) text = "Cash out";
-    else if (live.every(m => m === "same")) text = "REPEAT";
-    else if (live.every(m => m === live[0]) && live[0].startsWith("slot")) {
-      const j = +live[0].slice(4);
-      text = `Reroll slot ${j + 1} (${BY[h[j]].name.toLowerCase()})`;
-    } else {
-      // One move while enough rerolls remain, cash out below that: state the cutoff.
-      const nonCash = [...new Set(live.filter(m => m !== "cash"))];
-      const ks = moves.filter(x => x.m !== "cash").map(x => x.k);
-      const n = Math.min(...ks);
-      const cutoff = nonCash.length === 1 && moves.every(x => x.m === "cash" ? x.k < n : x.k >= n);
-      if (cutoff) {
-        const m = nonCash[0];
-        const what = m === "same" ? `reroll slot ${t + 1}`
-          : `reroll slot ${+m.slice(4) + 1} (${BY[h[+m.slice(4)]].name.toLowerCase()})`;
-        text = `With ${n} or more rerolls left, ${what}; with fewer, cash out`;
-      } else text = `Enter the new symbol in slot ${t + 1} for the next move`;
-    }
-    if (!groups.has(text)) groups.set(text, []);
-    groups.get(text).push(s.id);
-  }
-  return groups;
 }
 
 // ---------- UI ----------
@@ -372,30 +394,6 @@ function render() {
     : `Reroll slot ${target + 1} (${BY[best.act].name.toLowerCase()})`;
   document.getElementById("jump-action").textContent = document.getElementById("action").textContent;
 
-  // Plan: shown only when a reroll is recommended.
-  const planEl = document.getElementById("plan");
-  if (best.act === "stop") planEl.innerHTML = "";
-  else {
-    const groups = buildPlan(hand, rerolls, target);
-    const rows = [];
-    let repeatSyms = null;
-    for (const [text, syms] of groups) {
-      if (text === "REPEAT") { repeatSyms = syms; continue; }
-      rows.push({ syms, text });
-    }
-    if (repeatSyms) rows.push({
-      syms: repeatSyms,
-      text: rows.length
-        ? `Reroll slot ${target + 1} again until it lands on a symbol above or rerolls run out`
-        : `Reroll slot ${target + 1} again until rerolls run out`,
-    });
-    const head = rerolls === 1
-      ? `<li><span class="when">Last reroll: cash out whatever it lands on</span></li>`
-      : `<li><span class="when">After the reroll, if slot ${target + 1} shows:</span></li>`;
-    planEl.innerHTML = rerolls === 1 ? head : head + rows.map(r =>
-      `<li><span class="icons">${r.syms.map(id => icon(id, BY[id].name)).join("")}</span><span>${r.text}</span></li>`).join("");
-  }
-
   // Note: only when it adds information (ties and close calls).
   let note = "";
   const name = o => o.act === "stop" ? "cash out" : `reroll ${BY[o.act].name.toLowerCase()}`;
@@ -426,10 +424,58 @@ document.getElementById("machines-note").textContent =
   `With best play, after the 1-gold spin and every reroll. Never rerolling: ${signed(spinEV(0))} gold per spin.`;
 render();
 
-// Show the best-move bar only while the verdict is off screen (the bar itself only displays on narrow screens).
+// ---------- Home: case tables, computed from the same solver ----------
+// Each rule's table lists its hands in data-hands ("crown crown crown blank; ...").
+const cell = (hand, r) => {
+  const [b, next] = options(hand, r);
+  const ev = +fmt(b.ev);
+  if (next && b.ev - next.ev <= TIE && [b.act, next.act].includes("stop")) return `Either (${ev})`;
+  return b.act === "stop" ? `Cash out (${ev})` : `Reroll ${BY[b.act].name.toLowerCase()} (${ev})`;
+};
+document.querySelectorAll("table[data-hands]").forEach(t => {
+  const hands = t.dataset.hands.split(";").map(h => h.trim().split(/\s+/));
+  t.innerHTML =
+    `<thead><tr><th>Hand</th><th>3 left</th><th>2 left</th><th>1 left</th></tr></thead><tbody>` +
+    hands.map(h => `<tr><td><span class="icons">${h.map(s => icon(s, BY[s].name)).join("")}</span></td>` +
+      [3, 2, 1].map(r => `<td>${cell(h, r)}</td>`).join("") + `</tr>`).join("") + `</tbody>`;
+});
+
+// ---------- Tabs ----------
+// Home by default; #advisor (or the jump bar's #verdict) opens the advisor, so links and Back work.
+const tabs = [...document.querySelectorAll('[role="tab"]')];
 const jump = document.getElementById("jump");
+let verdictInView = true;
+const updateJump = () => {
+  jump.hidden = verdictInView || document.getElementById("panel-advisor").hidden;
+};
+const tabFromHash = () => (location.hash === "#advisor" || location.hash === "#verdict") ? "advisor" : "home";
+function showTab(name, push) {
+  tabs.forEach(t => {
+    const on = t.dataset.tab === name;
+    t.setAttribute("aria-selected", String(on));
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+  });
+  if (push && tabFromHash() !== name)
+    history.pushState(null, "", name === "home" ? location.pathname + location.search : "#advisor");
+  updateJump();
+}
+tabs.forEach((t, i) => {
+  t.addEventListener("click", () => showTab(t.dataset.tab, true));
+  t.addEventListener("keydown", e => {
+    const j = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+    if (j === undefined) return;
+    e.preventDefault();
+    const next = tabs[(j + tabs.length) % tabs.length];
+    next.focus(); showTab(next.dataset.tab, true);
+  });
+});
+window.addEventListener("popstate", () => showTab(tabFromHash(), false));
+showTab(tabFromHash(), false);
+
+// Show the best-move bar only on the advisor, while the verdict is off screen (the bar itself only displays on narrow screens).
 if ("IntersectionObserver" in window)
-  new IntersectionObserver(([e]) => { jump.hidden = e.isIntersecting; })
+  new IntersectionObserver(([e]) => { verdictInView = e.isIntersecting; updateJump(); })
     .observe(document.getElementById("verdict"));
 </script>
 </body>
