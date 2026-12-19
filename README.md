@@ -4,7 +4,7 @@ An unofficial best-move advisor and exact solver for the Casino room's slot mach
 **Use it in the browser: https://drewzing.github.io/bp-slot-advisor/**
 Pick the symbol showing in each of the 4 slots and how many rerolls you have left. The page tells you whether to reroll a slot or cash out, what to do after the reroll lands, and how every option ranks.
 
-## Is the machine worth playing?
+## Is the machine net positive?
 Yes, if you reroll well. Here is the expected gold per spin with best play, after the 1-gold spin and every reroll:
 
 | Rerolls per spin | Expected gold per spin |
