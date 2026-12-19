@@ -1,0 +1,1651 @@
+slot1,slot2,slot3,slot4,rerolls_left,current_payout,best_action,best_ev,runner_up,runner_up_ev
+coin,coin,coin,coin,5,5,stop,5,reroll coin,3.0
+coin,coin,coin,coin,4,5,stop,5,reroll coin,3.0
+coin,coin,coin,coin,3,5,stop,5,reroll coin,2.997
+coin,coin,coin,coin,2,5,stop,5,reroll coin,2.97
+coin,coin,coin,coin,1,5,stop,5,reroll coin,2.7
+coin,coin,coin,blank,5,3,stop,3,reroll blank,3.0
+coin,coin,coin,blank,4,3,stop,3,reroll blank,3.0
+coin,coin,coin,blank,3,3,stop,3,reroll blank,2.997
+coin,coin,coin,blank,2,3,stop,3,reroll blank,2.97
+coin,coin,coin,blank,1,3,stop,3,reroll blank,2.7
+coin,coin,coin,triple,5,3,stop,3,reroll triple,3.0
+coin,coin,coin,triple,4,3,stop,3,reroll triple,3.0
+coin,coin,coin,triple,3,3,stop,3,reroll triple,2.997
+coin,coin,coin,triple,2,3,stop,3,reroll triple,2.97
+coin,coin,coin,triple,1,3,stop,3,reroll triple,2.7
+coin,coin,coin,2x,5,6,stop,6,reroll 2x,3.0
+coin,coin,coin,2x,4,6,stop,6,reroll 2x,3.0
+coin,coin,coin,2x,3,6,stop,6,reroll 2x,2.997
+coin,coin,coin,2x,2,6,stop,6,reroll 2x,2.97
+coin,coin,coin,2x,1,6,stop,6,reroll 2x,2.7
+coin,coin,coin,snake,5,0,reroll snake,3.0,reroll coin,0.7
+coin,coin,coin,snake,4,0,reroll snake,3.0,reroll coin,0.553
+coin,coin,coin,snake,3,0,reroll snake,2.997,reroll coin,0.362
+coin,coin,coin,snake,2,0,reroll snake,2.97,reroll coin,0.13
+coin,coin,coin,snake,1,0,reroll snake,2.7,stop,0
+coin,coin,coin,crown,5,3,stop,3,reroll crown,3.0
+coin,coin,coin,crown,4,3,stop,3,reroll crown,3.0
+coin,coin,coin,crown,3,3,stop,3,reroll crown,2.997
+coin,coin,coin,crown,2,3,stop,3,reroll crown,2.97
+coin,coin,coin,crown,1,3,stop,3,reroll crown,2.7
+coin,coin,coin,net,5,3,stop,3,reroll net,3.0
+coin,coin,coin,net,4,3,stop,3,reroll net,3.0
+coin,coin,coin,net,3,3,stop,3,reroll net,2.997
+coin,coin,coin,net,2,3,stop,3,reroll net,2.97
+coin,coin,coin,net,1,3,stop,3,reroll net,2.7
+coin,coin,coin,clover,5,13,stop,13,reroll coin,12.848
+coin,coin,coin,clover,4,13,stop,13,reroll coin,12.315
+coin,coin,coin,clover,3,13,stop,13,reroll coin,11.729
+coin,coin,coin,clover,2,13,stop,13,reroll coin,11.016
+coin,coin,coin,clover,1,13,stop,13,reroll coin,10.0
+coin,coin,blank,blank,5,0,reroll blank,0.558,stop,0
+coin,coin,blank,blank,4,0,reroll blank,0.42,stop,0
+coin,coin,blank,blank,3,0,reroll blank,0.265,stop,0
+coin,coin,blank,blank,2,0,reroll blank,0.112,stop,0
+coin,coin,blank,blank,1,0,reroll blank,-0.0,stop,0
+coin,coin,blank,triple,5,0,reroll blank,0.591,reroll triple,0.558
+coin,coin,blank,triple,4,0,reroll blank,0.431,reroll triple,0.42
+coin,coin,blank,triple,3,0,reroll blank,0.265,reroll triple,0.265
+coin,coin,blank,triple,2,0,reroll blank,0.112,reroll triple,0.112
+coin,coin,blank,triple,1,0,reroll blank,-0.0,reroll triple,-0.0
+coin,coin,blank,2x,5,0,reroll blank,2.79,reroll 2x,0.558
+coin,coin,blank,2x,4,0,reroll blank,2.53,reroll 2x,0.42
+coin,coin,blank,2x,3,0,reroll blank,2.178,reroll 2x,0.265
+coin,coin,blank,2x,2,0,reroll blank,1.69,reroll 2x,0.112
+coin,coin,blank,2x,1,0,reroll blank,1.0,reroll 2x,-0.0
+coin,coin,blank,snake,5,0,reroll blank,0.7,reroll snake,0.558
+coin,coin,blank,snake,4,0,reroll blank,0.553,reroll snake,0.42
+coin,coin,blank,snake,3,0,reroll blank,0.362,reroll snake,0.265
+coin,coin,blank,snake,2,0,reroll blank,0.13,reroll snake,0.112
+coin,coin,blank,snake,1,0,reroll snake,-0.0,stop,0
+coin,coin,blank,crown,5,0,reroll blank,0.596,reroll crown,0.558
+coin,coin,blank,crown,4,0,reroll blank,0.42,reroll crown,0.42
+coin,coin,blank,crown,3,0,reroll blank,0.265,reroll crown,0.265
+coin,coin,blank,crown,2,0,reroll blank,0.112,reroll crown,0.112
+coin,coin,blank,crown,1,0,reroll blank,-0.0,reroll crown,-0.0
+coin,coin,blank,net,5,0,reroll blank,1.019,reroll net,0.558
+coin,coin,blank,net,4,0,reroll blank,0.902,reroll net,0.42
+coin,coin,blank,net,3,0,reroll blank,0.749,reroll net,0.265
+coin,coin,blank,net,2,0,reroll blank,0.551,reroll net,0.112
+coin,coin,blank,net,1,0,reroll blank,0.3,reroll net,-0.0
+coin,coin,blank,clover,5,10,reroll blank,12.848,reroll coin,12.121
+coin,coin,blank,clover,4,10,reroll blank,12.315,reroll coin,11.314
+coin,coin,blank,clover,3,10,reroll blank,11.729,reroll coin,10.588
+coin,coin,blank,clover,2,10,reroll blank,11.016,reroll coin,10.026
+coin,coin,blank,clover,1,10,reroll blank,10.0,stop,10
+coin,coin,triple,triple,5,0,reroll coin,1.131,reroll triple,0.591
+coin,coin,triple,triple,4,0,reroll coin,0.727,reroll triple,0.431
+coin,coin,triple,triple,3,0,reroll coin,0.372,reroll triple,0.265
+coin,coin,triple,triple,2,0,reroll coin,0.112,reroll triple,0.112
+coin,coin,triple,triple,1,0,reroll coin,0.0,reroll triple,-0.0
+coin,coin,triple,2x,5,0,reroll triple,2.79,reroll 2x,0.591
+coin,coin,triple,2x,4,0,reroll triple,2.53,reroll 2x,0.431
+coin,coin,triple,2x,3,0,reroll triple,2.178,reroll 2x,0.265
+coin,coin,triple,2x,2,0,reroll triple,1.69,reroll 2x,0.112
+coin,coin,triple,2x,1,0,reroll triple,1.0,reroll 2x,-0.0
+coin,coin,triple,snake,5,0,reroll triple,0.7,reroll snake,0.591
+coin,coin,triple,snake,4,0,reroll triple,0.553,reroll snake,0.431
+coin,coin,triple,snake,3,0,reroll triple,0.362,reroll snake,0.265
+coin,coin,triple,snake,2,0,reroll triple,0.13,reroll snake,0.112
+coin,coin,triple,snake,1,0,reroll snake,-0.0,stop,0
+coin,coin,triple,crown,5,0,reroll triple,0.596,reroll crown,0.591
+coin,coin,triple,crown,4,0,reroll crown,0.431,reroll triple,0.42
+coin,coin,triple,crown,3,0,reroll triple,0.265,reroll crown,0.265
+coin,coin,triple,crown,2,0,reroll triple,0.112,reroll crown,0.112
+coin,coin,triple,crown,1,0,reroll triple,-0.0,reroll crown,-0.0
+coin,coin,triple,net,5,0,reroll triple,1.019,reroll net,0.591
+coin,coin,triple,net,4,0,reroll triple,0.902,reroll net,0.431
+coin,coin,triple,net,3,0,reroll triple,0.749,reroll net,0.265
+coin,coin,triple,net,2,0,reroll triple,0.551,reroll net,0.112
+coin,coin,triple,net,1,0,reroll triple,0.3,reroll net,-0.0
+coin,coin,triple,clover,5,10,reroll triple,12.848,reroll coin,12.319
+coin,coin,triple,clover,4,10,reroll triple,12.315,reroll coin,11.483
+coin,coin,triple,clover,3,10,reroll triple,11.729,reroll coin,10.687
+coin,coin,triple,clover,2,10,reroll triple,11.016,reroll coin,10.026
+coin,coin,triple,clover,1,10,reroll triple,10.0,stop,10
+coin,coin,2x,2x,5,0,reroll 2x,2.79,reroll coin,0.454
+coin,coin,2x,2x,4,0,reroll 2x,2.53,reroll coin,0.183
+coin,coin,2x,2x,3,0,reroll 2x,2.178,stop,0
+coin,coin,2x,2x,2,0,reroll 2x,1.69,stop,0
+coin,coin,2x,2x,1,0,reroll 2x,1.0,stop,0
+coin,coin,2x,snake,5,0,reroll snake,2.79,reroll 2x,0.7
+coin,coin,2x,snake,4,0,reroll snake,2.53,reroll 2x,0.553
+coin,coin,2x,snake,3,0,reroll snake,2.178,reroll 2x,0.362
+coin,coin,2x,snake,2,0,reroll snake,1.69,reroll 2x,0.13
+coin,coin,2x,snake,1,0,reroll snake,1.0,stop,0
+coin,coin,2x,crown,5,0,reroll crown,2.79,reroll 2x,0.596
+coin,coin,2x,crown,4,0,reroll crown,2.53,reroll 2x,0.42
+coin,coin,2x,crown,3,0,reroll crown,2.178,reroll 2x,0.265
+coin,coin,2x,crown,2,0,reroll crown,1.69,reroll 2x,0.112
+coin,coin,2x,crown,1,0,reroll crown,1.0,reroll 2x,-0.0
+coin,coin,2x,net,5,0,reroll net,2.79,reroll coin,1.475
+coin,coin,2x,net,4,0,reroll net,2.53,reroll coin,1.071
+coin,coin,2x,net,3,0,reroll net,2.178,reroll 2x,0.749
+coin,coin,2x,net,2,0,reroll net,1.69,reroll 2x,0.551
+coin,coin,2x,net,1,0,reroll net,1.0,reroll 2x,0.3
+coin,coin,2x,clover,5,20,reroll coin,26.174,stop,20
+coin,coin,2x,clover,4,20,reroll coin,24.387,stop,20
+coin,coin,2x,clover,3,20,reroll coin,22.707,stop,20
+coin,coin,2x,clover,2,20,reroll coin,21.192,stop,20
+coin,coin,2x,clover,1,20,stop,20,reroll coin,19.2
+coin,coin,snake,snake,5,0,reroll snake,0.7,stop,0
+coin,coin,snake,snake,4,0,reroll snake,0.553,stop,0
+coin,coin,snake,snake,3,0,reroll snake,0.362,stop,0
+coin,coin,snake,snake,2,0,reroll snake,0.13,stop,0
+coin,coin,snake,snake,1,0,stop,0,reroll coin,-0.76
+coin,coin,snake,crown,5,0,reroll crown,0.7,reroll snake,0.596
+coin,coin,snake,crown,4,0,reroll crown,0.553,reroll snake,0.42
+coin,coin,snake,crown,3,0,reroll crown,0.362,reroll snake,0.265
+coin,coin,snake,crown,2,0,reroll crown,0.13,reroll snake,0.112
+coin,coin,snake,crown,1,0,reroll snake,-0.0,stop,0
+coin,coin,snake,net,5,3,stop,3,reroll coin,2.837
+coin,coin,snake,net,4,3,stop,3,reroll coin,2.813
+coin,coin,snake,net,3,3,stop,3,reroll coin,2.784
+coin,coin,snake,net,2,3,stop,3,reroll coin,2.747
+coin,coin,snake,net,1,3,stop,3,reroll coin,2.7
+coin,coin,snake,clover,5,0,reroll snake,12.848,reroll coin,12.273
+coin,coin,snake,clover,4,0,reroll snake,12.315,reroll coin,11.437
+coin,coin,snake,clover,3,0,reroll snake,11.729,reroll coin,10.592
+coin,coin,snake,clover,2,0,reroll snake,11.016,reroll coin,8.754
+coin,coin,snake,clover,1,0,reroll snake,10.0,stop,0
+coin,coin,crown,crown,5,0,reroll coin,1.982,reroll crown,0.596
+coin,coin,crown,crown,4,0,reroll coin,0.904,reroll crown,0.42
+coin,coin,crown,crown,3,0,reroll crown,0.265,reroll coin,0.219
+coin,coin,crown,crown,2,0,reroll crown,0.112,stop,0
+coin,coin,crown,crown,1,0,reroll crown,-0.0,stop,0
+coin,coin,crown,net,5,0,reroll crown,1.019,reroll net,0.596
+coin,coin,crown,net,4,0,reroll crown,0.902,reroll net,0.42
+coin,coin,crown,net,3,0,reroll crown,0.749,reroll net,0.265
+coin,coin,crown,net,2,0,reroll crown,0.551,reroll net,0.112
+coin,coin,crown,net,1,0,reroll crown,0.3,reroll net,-0.0
+coin,coin,crown,clover,5,10,reroll crown,12.848,reroll coin,12.149
+coin,coin,crown,clover,4,10,reroll crown,12.315,reroll coin,11.314
+coin,coin,crown,clover,3,10,reroll crown,11.729,reroll coin,10.588
+coin,coin,crown,clover,2,10,reroll crown,11.016,reroll coin,10.026
+coin,coin,crown,clover,1,10,reroll crown,10.0,stop,10
+coin,coin,net,net,5,0,reroll net,1.019,stop,0
+coin,coin,net,net,4,0,reroll net,0.902,stop,0
+coin,coin,net,net,3,0,reroll net,0.749,stop,0
+coin,coin,net,net,2,0,reroll net,0.551,stop,0
+coin,coin,net,net,1,0,reroll net,0.3,stop,0
+coin,coin,net,clover,5,10,reroll coin,13.179,reroll net,12.848
+coin,coin,net,clover,4,10,reroll coin,12.408,reroll net,12.315
+coin,coin,net,clover,3,10,reroll net,11.729,reroll coin,11.658
+coin,coin,net,clover,2,10,reroll net,11.016,reroll coin,10.98
+coin,coin,net,clover,1,10,reroll coin,10.4,reroll net,10.0
+coin,coin,clover,clover,5,20,reroll coin,25.573,stop,20
+coin,coin,clover,clover,4,20,reroll coin,23.958,stop,20
+coin,coin,clover,clover,3,20,reroll coin,22.438,stop,20
+coin,coin,clover,clover,2,20,reroll coin,21.066,stop,20
+coin,coin,clover,clover,1,20,stop,20,reroll coin,19.1
+coin,blank,blank,blank,5,0,stop,0,reroll blank,-0.761
+coin,blank,blank,blank,4,0,stop,0,reroll blank,-0.815
+coin,blank,blank,blank,3,0,stop,0,reroll blank,-0.866
+coin,blank,blank,blank,2,0,stop,0,reroll coin,-0.9
+coin,blank,blank,blank,1,0,stop,0,reroll coin,-0.9
+coin,blank,blank,triple,5,0,stop,0,reroll blank,-0.666
+coin,blank,blank,triple,4,0,stop,0,reroll blank,-0.777
+coin,blank,blank,triple,3,0,stop,0,reroll blank,-0.855
+coin,blank,blank,triple,2,0,stop,0,reroll coin,-0.9
+coin,blank,blank,triple,1,0,stop,0,reroll coin,-0.9
+coin,blank,blank,2x,5,0,reroll blank,0.097,stop,0
+coin,blank,blank,2x,4,0,stop,0,reroll blank,-0.094
+coin,blank,blank,2x,3,0,stop,0,reroll blank,-0.272
+coin,blank,blank,2x,2,0,stop,0,reroll blank,-0.5
+coin,blank,blank,2x,1,0,stop,0,reroll coin,-0.8
+coin,blank,blank,snake,5,0,stop,0,reroll blank,-0.584
+coin,blank,blank,snake,4,0,stop,0,reroll blank,-0.666
+coin,blank,blank,snake,3,0,stop,0,reroll blank,-0.741
+coin,blank,blank,snake,2,0,stop,0,reroll coin,-0.789
+coin,blank,blank,snake,1,0,stop,0,reroll coin,-0.88
+coin,blank,blank,crown,5,0,stop,0,reroll blank,-0.688
+coin,blank,blank,crown,4,0,stop,0,reroll blank,-0.797
+coin,blank,blank,crown,3,0,stop,0,reroll blank,-0.866
+coin,blank,blank,crown,2,0,stop,0,reroll coin,-0.9
+coin,blank,blank,crown,1,0,stop,0,reroll coin,-0.9
+coin,blank,blank,net,5,0,stop,0,reroll blank,-0.198
+coin,blank,blank,net,4,0,stop,0,reroll blank,-0.296
+coin,blank,blank,net,3,0,stop,0,reroll blank,-0.403
+coin,blank,blank,net,2,0,stop,0,reroll blank,-0.506
+coin,blank,blank,net,1,0,stop,0,reroll coin,-0.6
+coin,blank,blank,clover,5,10,reroll blank,12.121,reroll coin,11.549
+coin,blank,blank,clover,4,10,reroll blank,11.314,reroll coin,10.807
+coin,blank,blank,clover,3,10,reroll blank,10.588,reroll coin,10.291
+coin,blank,blank,clover,2,10,reroll coin,10.026,reroll blank,10.026
+coin,blank,blank,clover,1,10,stop,10,reroll coin,9.1
+coin,blank,triple,triple,5,0,reroll coin,1.131,reroll blank,1.131
+coin,blank,triple,triple,4,0,reroll coin,0.727,reroll blank,0.727
+coin,blank,triple,triple,3,0,reroll coin,0.372,reroll blank,0.372
+coin,blank,triple,triple,2,0,reroll coin,0.112,reroll blank,0.112
+coin,blank,triple,triple,1,0,reroll coin,0.0,reroll blank,0.0
+coin,blank,triple,2x,5,0,reroll blank,0.485,reroll triple,0.097
+coin,blank,triple,2x,4,0,reroll blank,0.175,stop,0
+coin,blank,triple,2x,3,0,stop,0,reroll blank,-0.083
+coin,blank,triple,2x,2,0,stop,0,reroll blank,-0.4
+coin,blank,triple,2x,1,0,stop,0,reroll coin,-0.8
+coin,blank,triple,snake,5,0,stop,0,reroll blank,-0.491
+coin,blank,triple,snake,4,0,stop,0,reroll blank,-0.613
+coin,blank,triple,snake,3,0,stop,0,reroll blank,-0.722
+coin,blank,triple,snake,2,0,stop,0,reroll coin,-0.789
+coin,blank,triple,snake,1,0,stop,0,reroll coin,-0.88
+coin,blank,triple,crown,5,0,stop,0,reroll blank,-0.593
+coin,blank,triple,crown,4,0,stop,0,reroll blank,-0.759
+coin,blank,triple,crown,3,0,stop,0,reroll blank,-0.855
+coin,blank,triple,crown,2,0,stop,0,reroll coin,-0.9
+coin,blank,triple,crown,1,0,stop,0,reroll coin,-0.9
+coin,blank,triple,net,5,0,stop,0,reroll blank,-0.061
+coin,blank,triple,net,4,0,stop,0,reroll blank,-0.198
+coin,blank,triple,net,3,0,stop,0,reroll blank,-0.342
+coin,blank,triple,net,2,0,stop,0,reroll blank,-0.476
+coin,blank,triple,net,1,0,stop,0,reroll coin,-0.6
+coin,blank,triple,clover,5,10,reroll blank,12.319,reroll triple,12.121
+coin,blank,triple,clover,4,10,reroll blank,11.483,reroll triple,11.314
+coin,blank,triple,clover,3,10,reroll blank,10.687,reroll triple,10.588
+coin,blank,triple,clover,2,10,reroll coin,10.026,reroll blank,10.026
+coin,blank,triple,clover,1,10,stop,10,reroll coin,9.1
+coin,blank,2x,2x,5,0,reroll blank,0.454,reroll 2x,0.097
+coin,blank,2x,2x,4,0,reroll blank,0.183,stop,0
+coin,blank,2x,2x,3,0,stop,0,reroll blank,-0.014
+coin,blank,2x,2x,2,0,stop,0,reroll blank,-0.276
+coin,blank,2x,2x,1,0,stop,0,reroll coin,-0.6
+coin,blank,2x,snake,5,0,reroll blank,0.397,reroll snake,0.097
+coin,blank,2x,snake,4,0,reroll blank,0.159,stop,0
+coin,blank,2x,snake,3,0,stop,0,reroll blank,-0.012
+coin,blank,2x,snake,2,0,stop,0,reroll blank,-0.252
+coin,blank,2x,snake,1,0,stop,0,reroll coin,-0.76
+coin,blank,2x,crown,5,0,reroll blank,0.182,reroll crown,0.097
+coin,blank,2x,crown,4,0,stop,0,reroll blank,-0.071
+coin,blank,2x,crown,3,0,stop,0,reroll blank,-0.272
+coin,blank,2x,crown,2,0,stop,0,reroll blank,-0.5
+coin,blank,2x,crown,1,0,stop,0,reroll coin,-0.8
+coin,blank,2x,net,5,0,reroll blank,1.475,reroll coin,0.722
+coin,blank,2x,net,4,0,reroll blank,1.071,reroll coin,0.358
+coin,blank,2x,net,3,0,reroll blank,0.631,reroll coin,0.084
+coin,blank,2x,net,2,0,reroll blank,0.218,stop,0
+coin,blank,2x,net,1,0,stop,0,reroll coin,-0.2
+coin,blank,2x,clover,5,20,reroll coin,26.174,reroll blank,26.174
+coin,blank,2x,clover,4,20,reroll coin,24.387,reroll blank,24.387
+coin,blank,2x,clover,3,20,reroll coin,22.707,reroll blank,22.707
+coin,blank,2x,clover,2,20,reroll coin,21.192,reroll blank,21.192
+coin,blank,2x,clover,1,20,stop,20,reroll coin,19.2
+coin,blank,snake,snake,5,0,stop,0,reroll blank,-0.464
+coin,blank,snake,snake,4,0,stop,0,reroll blank,-0.546
+coin,blank,snake,snake,3,0,stop,0,reroll blank,-0.633
+coin,blank,snake,snake,2,0,stop,0,reroll coin,-0.76
+coin,blank,snake,snake,1,0,stop,0,reroll coin,-0.76
+coin,blank,snake,crown,5,0,stop,0,reroll blank,-0.5
+coin,blank,snake,crown,4,0,stop,0,reroll blank,-0.641
+coin,blank,snake,crown,3,0,stop,0,reroll blank,-0.741
+coin,blank,snake,crown,2,0,stop,0,reroll coin,-0.789
+coin,blank,snake,crown,1,0,stop,0,reroll coin,-0.88
+coin,blank,snake,net,5,3,stop,3,reroll coin,2.837
+coin,blank,snake,net,4,3,stop,3,reroll coin,2.813
+coin,blank,snake,net,3,3,stop,3,reroll coin,2.784
+coin,blank,snake,net,2,3,stop,3,reroll coin,2.747
+coin,blank,snake,net,1,3,stop,3,reroll coin,2.7
+coin,blank,snake,clover,5,0,reroll blank,12.273,reroll snake,12.121
+coin,blank,snake,clover,4,0,reroll blank,11.437,reroll snake,11.314
+coin,blank,snake,clover,3,0,reroll blank,10.592,reroll snake,10.588
+coin,blank,snake,clover,2,0,reroll snake,10.026,reroll blank,8.754
+coin,blank,snake,clover,1,0,reroll snake,9.1,stop,0
+coin,blank,crown,crown,5,0,reroll blank,1.982,reroll coin,1.975
+coin,blank,crown,crown,4,0,reroll blank,0.904,reroll coin,0.879
+coin,blank,crown,crown,3,0,reroll blank,0.219,reroll coin,0.185
+coin,blank,crown,crown,2,0,stop,0,reroll coin,-0.332
+coin,blank,crown,crown,1,0,stop,0,reroll coin,-0.9
+coin,blank,crown,net,5,0,stop,0,reroll blank,-0.088
+coin,blank,crown,net,4,0,stop,0,reroll blank,-0.256
+coin,blank,crown,net,3,0,stop,0,reroll blank,-0.403
+coin,blank,crown,net,2,0,stop,0,reroll blank,-0.506
+coin,blank,crown,net,1,0,stop,0,reroll coin,-0.6
+coin,blank,crown,clover,5,10,reroll blank,12.149,reroll crown,12.121
+coin,blank,crown,clover,4,10,reroll blank,11.314,reroll crown,11.314
+coin,blank,crown,clover,3,10,reroll blank,10.588,reroll crown,10.588
+coin,blank,crown,clover,2,10,reroll coin,10.026,reroll blank,10.026
+coin,blank,crown,clover,1,10,stop,10,reroll coin,9.1
+coin,blank,net,net,5,0,stop,0,reroll blank,-0.198
+coin,blank,net,net,4,0,stop,0,reroll blank,-0.296
+coin,blank,net,net,3,0,stop,0,reroll blank,-0.403
+coin,blank,net,net,2,0,stop,0,reroll blank,-0.506
+coin,blank,net,net,1,0,stop,0,reroll coin,-0.6
+coin,blank,net,clover,5,10,reroll blank,13.179,reroll coin,13.169
+coin,blank,net,clover,4,10,reroll blank,12.408,reroll coin,12.382
+coin,blank,net,clover,3,10,reroll blank,11.658,reroll coin,11.647
+coin,blank,net,clover,2,10,reroll coin,10.98,reroll blank,10.98
+coin,blank,net,clover,1,10,reroll coin,10.4,reroll blank,10.4
+coin,blank,clover,clover,5,20,reroll coin,25.573,reroll blank,25.573
+coin,blank,clover,clover,4,20,reroll coin,23.958,reroll blank,23.958
+coin,blank,clover,clover,3,20,reroll coin,22.438,reroll blank,22.438
+coin,blank,clover,clover,2,20,reroll coin,21.066,reroll blank,21.066
+coin,blank,clover,clover,1,20,stop,20,reroll coin,19.1
+coin,triple,triple,triple,5,9,reroll coin,10.729,stop,9
+coin,triple,triple,triple,4,9,reroll coin,10.43,stop,9
+coin,triple,triple,triple,3,9,reroll coin,10.05,stop,9
+coin,triple,triple,triple,2,9,reroll coin,9.57,stop,9
+coin,triple,triple,triple,1,9,stop,9,reroll coin,8.7
+coin,triple,triple,2x,5,0,reroll coin,4.092,reroll 2x,1.131
+coin,triple,triple,2x,4,0,reroll coin,3.425,reroll 2x,0.727
+coin,triple,triple,2x,3,0,reroll coin,2.694,reroll 2x,0.372
+coin,triple,triple,2x,2,0,reroll coin,1.89,reroll 2x,0.112
+coin,triple,triple,2x,1,0,reroll coin,1.0,reroll 2x,0.0
+coin,triple,triple,snake,5,0,reroll coin,1.311,reroll snake,1.131
+coin,triple,triple,snake,4,0,reroll coin,0.903,reroll snake,0.727
+coin,triple,triple,snake,3,0,reroll coin,0.519,reroll snake,0.372
+coin,triple,triple,snake,2,0,reroll coin,0.19,reroll snake,0.112
+coin,triple,triple,snake,1,0,reroll snake,0.0,stop,0
+coin,triple,triple,crown,5,0,reroll coin,1.145,reroll crown,1.131
+coin,triple,triple,crown,4,0,reroll coin,0.727,reroll crown,0.727
+coin,triple,triple,crown,3,0,reroll coin,0.372,reroll crown,0.372
+coin,triple,triple,crown,2,0,reroll coin,0.112,reroll crown,0.112
+coin,triple,triple,crown,1,0,reroll coin,0.0,reroll crown,0.0
+coin,triple,triple,net,5,0,reroll coin,1.758,reroll net,1.131
+coin,triple,triple,net,4,0,reroll coin,1.368,reroll net,0.727
+coin,triple,triple,net,3,0,reroll coin,0.978,reroll net,0.372
+coin,triple,triple,net,2,0,reroll coin,0.611,reroll net,0.112
+coin,triple,triple,net,1,0,reroll coin,0.3,reroll net,0.0
+coin,triple,triple,clover,5,10,reroll coin,13.707,reroll triple,12.319
+coin,triple,triple,clover,4,10,reroll coin,12.822,reroll triple,11.483
+coin,triple,triple,clover,3,10,reroll coin,11.933,reroll triple,10.687
+coin,triple,triple,clover,2,10,reroll coin,11.016,reroll triple,10.026
+coin,triple,triple,clover,1,10,reroll coin,10.0,stop,10
+coin,triple,2x,2x,5,0,reroll 2x,0.485,reroll triple,0.454
+coin,triple,2x,2x,4,0,reroll triple,0.183,reroll 2x,0.175
+coin,triple,2x,2x,3,0,stop,0,reroll triple,-0.014
+coin,triple,2x,2x,2,0,stop,0,reroll triple,-0.276
+coin,triple,2x,2x,1,0,stop,0,reroll coin,-0.6
+coin,triple,2x,snake,5,0,reroll snake,0.485,reroll triple,0.397
+coin,triple,2x,snake,4,0,reroll snake,0.175,reroll triple,0.159
+coin,triple,2x,snake,3,0,stop,0,reroll triple,-0.012
+coin,triple,2x,snake,2,0,stop,0,reroll triple,-0.252
+coin,triple,2x,snake,1,0,stop,0,reroll coin,-0.76
+coin,triple,2x,crown,5,0,reroll crown,0.485,reroll triple,0.182
+coin,triple,2x,crown,4,0,reroll crown,0.175,stop,0
+coin,triple,2x,crown,3,0,stop,0,reroll crown,-0.083
+coin,triple,2x,crown,2,0,stop,0,reroll crown,-0.4
+coin,triple,2x,crown,1,0,stop,0,reroll coin,-0.8
+coin,triple,2x,net,5,0,reroll triple,1.475,reroll coin,1.118
+coin,triple,2x,net,4,0,reroll triple,1.071,reroll coin,0.675
+coin,triple,2x,net,3,0,reroll triple,0.631,reroll coin,0.279
+coin,triple,2x,net,2,0,reroll triple,0.218,reroll coin,0.018
+coin,triple,2x,net,1,0,stop,0,reroll coin,-0.2
+coin,triple,2x,clover,5,20,reroll coin,26.174,reroll triple,26.174
+coin,triple,2x,clover,4,20,reroll coin,24.387,reroll triple,24.387
+coin,triple,2x,clover,3,20,reroll coin,22.707,reroll triple,22.707
+coin,triple,2x,clover,2,20,reroll coin,21.192,reroll triple,21.192
+coin,triple,2x,clover,1,20,stop,20,reroll coin,19.2
+coin,triple,snake,snake,5,0,stop,0,reroll triple,-0.464
+coin,triple,snake,snake,4,0,stop,0,reroll triple,-0.546
+coin,triple,snake,snake,3,0,stop,0,reroll triple,-0.633
+coin,triple,snake,snake,2,0,stop,0,reroll coin,-0.76
+coin,triple,snake,snake,1,0,stop,0,reroll coin,-0.76
+coin,triple,snake,crown,5,0,stop,0,reroll crown,-0.491
+coin,triple,snake,crown,4,0,stop,0,reroll crown,-0.613
+coin,triple,snake,crown,3,0,stop,0,reroll crown,-0.722
+coin,triple,snake,crown,2,0,stop,0,reroll coin,-0.789
+coin,triple,snake,crown,1,0,stop,0,reroll coin,-0.88
+coin,triple,snake,net,5,3,stop,3,reroll coin,2.837
+coin,triple,snake,net,4,3,stop,3,reroll coin,2.813
+coin,triple,snake,net,3,3,stop,3,reroll coin,2.784
+coin,triple,snake,net,2,3,stop,3,reroll coin,2.747
+coin,triple,snake,net,1,3,stop,3,reroll coin,2.7
+coin,triple,snake,clover,5,0,reroll snake,12.319,reroll triple,12.273
+coin,triple,snake,clover,4,0,reroll snake,11.483,reroll triple,11.437
+coin,triple,snake,clover,3,0,reroll snake,10.687,reroll triple,10.592
+coin,triple,snake,clover,2,0,reroll snake,10.026,reroll triple,8.754
+coin,triple,snake,clover,1,0,reroll snake,9.1,stop,0
+coin,triple,crown,crown,5,0,reroll triple,1.982,reroll coin,1.981
+coin,triple,crown,crown,4,0,reroll triple,0.904,reroll coin,0.9
+coin,triple,crown,crown,3,0,reroll triple,0.219,reroll coin,0.196
+coin,triple,crown,crown,2,0,stop,0,reroll coin,-0.332
+coin,triple,crown,crown,1,0,stop,0,reroll coin,-0.9
+coin,triple,crown,net,5,0,stop,0,reroll crown,-0.061
+coin,triple,crown,net,4,0,stop,0,reroll crown,-0.198
+coin,triple,crown,net,3,0,stop,0,reroll crown,-0.342
+coin,triple,crown,net,2,0,stop,0,reroll crown,-0.476
+coin,triple,crown,net,1,0,stop,0,reroll coin,-0.6
+coin,triple,crown,clover,5,10,reroll crown,12.319,reroll triple,12.149
+coin,triple,crown,clover,4,10,reroll crown,11.483,reroll triple,11.314
+coin,triple,crown,clover,3,10,reroll crown,10.687,reroll triple,10.588
+coin,triple,crown,clover,2,10,reroll coin,10.026,reroll triple,10.026
+coin,triple,crown,clover,1,10,stop,10,reroll coin,9.1
+coin,triple,net,net,5,0,stop,0,reroll net,-0.061
+coin,triple,net,net,4,0,stop,0,reroll net,-0.198
+coin,triple,net,net,3,0,stop,0,reroll net,-0.342
+coin,triple,net,net,2,0,stop,0,reroll net,-0.476
+coin,triple,net,net,1,0,stop,0,reroll coin,-0.6
+coin,triple,net,clover,5,10,reroll coin,13.222,reroll triple,13.179
+coin,triple,net,clover,4,10,reroll coin,12.411,reroll triple,12.408
+coin,triple,net,clover,3,10,reroll triple,11.658,reroll coin,11.65
+coin,triple,net,clover,2,10,reroll coin,10.98,reroll triple,10.98
+coin,triple,net,clover,1,10,reroll coin,10.4,reroll triple,10.4
+coin,triple,clover,clover,5,20,reroll coin,25.573,reroll triple,25.573
+coin,triple,clover,clover,4,20,reroll coin,23.958,reroll triple,23.958
+coin,triple,clover,clover,3,20,reroll coin,22.438,reroll triple,22.438
+coin,triple,clover,clover,2,20,reroll coin,21.066,reroll triple,21.066
+coin,triple,clover,clover,1,20,stop,20,reroll coin,19.1
+coin,2x,2x,2x,5,0,reroll 2x,0.454,stop,0
+coin,2x,2x,2x,4,0,reroll 2x,0.183,stop,0
+coin,2x,2x,2x,3,0,stop,0,reroll 2x,-0.014
+coin,2x,2x,2x,2,0,stop,0,reroll coin,-0.176
+coin,2x,2x,2x,1,0,stop,0,reroll coin,-0.2
+coin,2x,2x,snake,5,0,reroll snake,0.454,reroll 2x,0.397
+coin,2x,2x,snake,4,0,reroll snake,0.183,reroll 2x,0.159
+coin,2x,2x,snake,3,0,stop,0,reroll 2x,-0.012
+coin,2x,2x,snake,2,0,stop,0,reroll coin,-0.126
+coin,2x,2x,snake,1,0,stop,0,reroll coin,-0.52
+coin,2x,2x,crown,5,0,reroll crown,0.454,reroll 2x,0.182
+coin,2x,2x,crown,4,0,reroll crown,0.183,stop,0
+coin,2x,2x,crown,3,0,stop,0,reroll crown,-0.014
+coin,2x,2x,crown,2,0,stop,0,reroll crown,-0.276
+coin,2x,2x,crown,1,0,stop,0,reroll coin,-0.6
+coin,2x,2x,net,5,0,reroll coin,2.583,reroll 2x,1.475
+coin,2x,2x,net,4,0,reroll coin,2.126,reroll 2x,1.071
+coin,2x,2x,net,3,0,reroll coin,1.643,reroll 2x,0.631
+coin,2x,2x,net,2,0,reroll coin,1.134,reroll 2x,0.218
+coin,2x,2x,net,1,0,reroll coin,0.6,stop,0
+coin,2x,2x,clover,5,40,reroll coin,51.474,stop,40
+coin,2x,2x,clover,4,40,reroll coin,49.072,stop,40
+coin,2x,2x,clover,3,40,reroll coin,46.373,stop,40
+coin,2x,2x,clover,2,40,reroll coin,43.34,stop,40
+coin,2x,2x,clover,1,40,stop,40,reroll coin,39.4
+coin,2x,snake,snake,5,0,reroll snake,0.397,stop,0
+coin,2x,snake,snake,4,0,reroll snake,0.159,stop,0
+coin,2x,snake,snake,3,0,stop,0,reroll snake,-0.012
+coin,2x,snake,snake,2,0,stop,0,reroll snake,-0.252
+coin,2x,snake,snake,1,0,stop,0,reroll coin,-0.52
+coin,2x,snake,crown,5,0,reroll crown,0.397,reroll snake,0.182
+coin,2x,snake,crown,4,0,reroll crown,0.159,stop,0
+coin,2x,snake,crown,3,0,stop,0,reroll crown,-0.012
+coin,2x,snake,crown,2,0,stop,0,reroll crown,-0.252
+coin,2x,snake,crown,1,0,stop,0,reroll coin,-0.76
+coin,2x,snake,net,5,6,reroll coin,7.321,stop,6
+coin,2x,snake,net,4,6,reroll coin,7.163,stop,6
+coin,2x,snake,net,3,6,reroll coin,6.966,stop,6
+coin,2x,snake,net,2,6,reroll coin,6.716,stop,6
+coin,2x,snake,net,1,6,reroll coin,6.4,stop,6
+coin,2x,snake,clover,5,0,reroll coin,26.202,reroll snake,26.174
+coin,2x,snake,clover,4,0,reroll coin,24.425,reroll snake,24.387
+coin,2x,snake,clover,3,0,reroll snake,22.707,reroll coin,22.577
+coin,2x,snake,clover,2,0,reroll snake,21.192,reroll coin,18.776
+coin,2x,snake,clover,1,0,reroll snake,19.2,reroll coin,0.04
+coin,2x,crown,crown,5,0,reroll coin,2.218,reroll 2x,1.982
+coin,2x,crown,crown,4,0,reroll coin,1.064,reroll 2x,0.904
+coin,2x,crown,crown,3,0,reroll coin,0.297,reroll 2x,0.219
+coin,2x,crown,crown,2,0,stop,0,reroll coin,-0.232
+coin,2x,crown,crown,1,0,stop,0,reroll coin,-0.8
+coin,2x,crown,net,5,0,reroll crown,1.475,reroll coin,0.811
+coin,2x,crown,net,4,0,reroll crown,1.071,reroll coin,0.391
+coin,2x,crown,net,3,0,reroll crown,0.631,reroll coin,0.084
+coin,2x,crown,net,2,0,reroll crown,0.218,stop,0
+coin,2x,crown,net,1,0,stop,0,reroll coin,-0.2
+coin,2x,crown,clover,5,20,reroll coin,26.174,reroll crown,26.174
+coin,2x,crown,clover,4,20,reroll coin,24.387,reroll crown,24.387
+coin,2x,crown,clover,3,20,reroll coin,22.707,reroll crown,22.707
+coin,2x,crown,clover,2,20,reroll coin,21.192,reroll crown,21.192
+coin,2x,crown,clover,1,20,stop,20,reroll coin,19.2
+coin,2x,net,net,5,0,reroll net,1.475,reroll coin,0.722
+coin,2x,net,net,4,0,reroll net,1.071,reroll coin,0.358
+coin,2x,net,net,3,0,reroll net,0.631,reroll coin,0.084
+coin,2x,net,net,2,0,reroll net,0.218,stop,0
+coin,2x,net,net,1,0,stop,0,reroll coin,-0.2
+coin,2x,net,clover,5,20,reroll coin,27.727,reroll net,26.174
+coin,2x,net,clover,4,20,reroll coin,26.218,reroll net,24.387
+coin,2x,net,clover,3,20,reroll coin,24.711,reroll net,22.707
+coin,2x,net,clover,2,20,reroll coin,23.222,reroll net,21.192
+coin,2x,net,clover,1,20,reroll coin,21.8,stop,20
+coin,2x,clover,clover,5,40,reroll coin,50.782,stop,40
+coin,2x,clover,clover,4,40,reroll coin,48.519,stop,40
+coin,2x,clover,clover,3,40,reroll coin,45.977,stop,40
+coin,2x,clover,clover,2,40,reroll coin,43.12,stop,40
+coin,2x,clover,clover,1,40,stop,40,reroll coin,39.2
+coin,snake,snake,snake,5,0,stop,0,reroll snake,-0.464
+coin,snake,snake,snake,4,0,stop,0,reroll snake,-0.546
+coin,snake,snake,snake,3,0,stop,0,reroll snake,-0.633
+coin,snake,snake,snake,2,0,stop,0,reroll coin,-0.64
+coin,snake,snake,snake,1,0,stop,0,reroll coin,-0.64
+coin,snake,snake,crown,5,0,stop,0,reroll crown,-0.464
+coin,snake,snake,crown,4,0,stop,0,reroll crown,-0.546
+coin,snake,snake,crown,3,0,stop,0,reroll crown,-0.633
+coin,snake,snake,crown,2,0,stop,0,reroll coin,-0.76
+coin,snake,snake,crown,1,0,stop,0,reroll coin,-0.76
+coin,snake,snake,net,5,6,reroll coin,6.0,stop,6
+coin,snake,snake,net,4,6,reroll coin,6.0,stop,6
+coin,snake,snake,net,3,6,reroll coin,6.0,stop,6
+coin,snake,snake,net,2,6,reroll coin,6.0,stop,6
+coin,snake,snake,net,1,6,reroll coin,6.0,stop,6
+coin,snake,snake,clover,5,0,reroll snake,12.273,reroll coin,11.769
+coin,snake,snake,clover,4,0,reroll snake,11.437,reroll coin,10.744
+coin,snake,snake,clover,3,0,reroll snake,10.592,reroll coin,8.155
+coin,snake,snake,clover,2,0,reroll snake,8.754,stop,0
+coin,snake,snake,clover,1,0,stop,0,reroll coin,-0.36
+coin,snake,crown,crown,5,0,reroll coin,2.144,reroll snake,1.982
+coin,snake,crown,crown,4,0,reroll coin,1.049,reroll snake,0.904
+coin,snake,crown,crown,3,0,reroll coin,0.305,reroll snake,0.219
+coin,snake,crown,crown,2,0,stop,0,reroll coin,-0.221
+coin,snake,crown,crown,1,0,stop,0,reroll coin,-0.88
+coin,snake,crown,net,5,3,stop,3,reroll coin,2.837
+coin,snake,crown,net,4,3,stop,3,reroll coin,2.813
+coin,snake,crown,net,3,3,stop,3,reroll coin,2.784
+coin,snake,crown,net,2,3,stop,3,reroll coin,2.747
+coin,snake,crown,net,1,3,stop,3,reroll coin,2.7
+coin,snake,crown,clover,5,0,reroll crown,12.273,reroll snake,12.149
+coin,snake,crown,clover,4,0,reroll crown,11.437,reroll snake,11.314
+coin,snake,crown,clover,3,0,reroll crown,10.592,reroll snake,10.588
+coin,snake,crown,clover,2,0,reroll snake,10.026,reroll crown,8.754
+coin,snake,crown,clover,1,0,reroll snake,9.1,stop,0
+coin,snake,net,net,5,3,stop,3,reroll coin,2.837
+coin,snake,net,net,4,3,stop,3,reroll coin,2.813
+coin,snake,net,net,3,3,stop,3,reroll coin,2.784
+coin,snake,net,net,2,3,stop,3,reroll coin,2.747
+coin,snake,net,net,1,3,stop,3,reroll coin,2.7
+coin,snake,net,clover,5,13,reroll coin,15.356,reroll snake,13.179
+coin,snake,net,clover,4,13,reroll coin,15.042,stop,13
+coin,snake,net,clover,3,13,reroll coin,14.69,stop,13
+coin,snake,net,clover,2,13,reroll coin,14.253,stop,13
+coin,snake,net,clover,1,13,reroll coin,13.7,stop,13
+coin,snake,clover,clover,5,0,reroll snake,25.573,reroll coin,25.571
+coin,snake,clover,clover,4,0,reroll snake,23.958,reroll coin,23.934
+coin,snake,clover,clover,3,0,reroll snake,22.438,reroll coin,22.197
+coin,snake,clover,clover,2,0,reroll snake,21.066,reroll coin,18.456
+coin,snake,clover,clover,1,0,reroll snake,19.1,stop,0
+coin,crown,crown,crown,5,0,reroll coin,29.925,reroll crown,1.982
+coin,crown,crown,crown,4,0,reroll coin,24.918,reroll crown,0.904
+coin,crown,crown,crown,3,0,reroll coin,19.476,reroll crown,0.219
+coin,crown,crown,crown,2,0,reroll coin,13.561,stop,0
+coin,crown,crown,crown,1,0,reroll coin,7.1,stop,0
+coin,crown,crown,net,5,0,reroll coin,2.531,reroll net,1.982
+coin,crown,crown,net,4,0,reroll coin,1.375,reroll net,0.904
+coin,crown,crown,net,3,0,reroll coin,0.495,reroll net,0.219
+coin,crown,crown,net,2,0,stop,0,reroll coin,-0.028
+coin,crown,crown,net,1,0,stop,0,reroll coin,-0.6
+coin,crown,crown,clover,5,10,reroll coin,13.149,reroll crown,12.149
+coin,crown,crown,clover,4,10,reroll coin,11.665,reroll crown,11.314
+coin,crown,crown,clover,3,10,reroll crown,10.588,reroll coin,10.574
+coin,crown,crown,clover,2,10,reroll coin,10.026,reroll crown,10.026
+coin,crown,crown,clover,1,10,stop,10,reroll coin,9.1
+coin,crown,net,net,5,0,stop,0,reroll net,-0.088
+coin,crown,net,net,4,0,stop,0,reroll net,-0.256
+coin,crown,net,net,3,0,stop,0,reroll crown,-0.403
+coin,crown,net,net,2,0,stop,0,reroll crown,-0.506
+coin,crown,net,net,1,0,stop,0,reroll coin,-0.6
+coin,crown,net,clover,5,10,reroll crown,13.179,reroll coin,13.169
+coin,crown,net,clover,4,10,reroll crown,12.408,reroll coin,12.382
+coin,crown,net,clover,3,10,reroll crown,11.658,reroll coin,11.647
+coin,crown,net,clover,2,10,reroll coin,10.98,reroll crown,10.98
+coin,crown,net,clover,1,10,reroll coin,10.4,reroll crown,10.4
+coin,crown,clover,clover,5,20,reroll coin,25.573,reroll crown,25.573
+coin,crown,clover,clover,4,20,reroll coin,23.958,reroll crown,23.958
+coin,crown,clover,clover,3,20,reroll coin,22.438,reroll crown,22.438
+coin,crown,clover,clover,2,20,reroll coin,21.066,reroll crown,21.066
+coin,crown,clover,clover,1,20,stop,20,reroll coin,19.1
+coin,net,net,net,5,0,stop,0,reroll net,-0.198
+coin,net,net,net,4,0,stop,0,reroll net,-0.296
+coin,net,net,net,3,0,stop,0,reroll net,-0.403
+coin,net,net,net,2,0,stop,0,reroll net,-0.506
+coin,net,net,net,1,0,stop,0,reroll coin,-0.6
+coin,net,net,clover,5,10,reroll net,13.179,reroll coin,13.169
+coin,net,net,clover,4,10,reroll net,12.408,reroll coin,12.382
+coin,net,net,clover,3,10,reroll net,11.658,reroll coin,11.647
+coin,net,net,clover,2,10,reroll coin,10.98,reroll net,10.98
+coin,net,net,clover,1,10,reroll coin,10.4,reroll net,10.4
+coin,net,clover,clover,5,20,reroll coin,26.493,reroll net,25.573
+coin,net,clover,clover,4,20,reroll coin,25.04,reroll net,23.958
+coin,net,clover,clover,3,20,reroll coin,23.712,reroll net,22.438
+coin,net,clover,clover,2,20,reroll coin,22.506,reroll net,21.066
+coin,net,clover,clover,1,20,reroll coin,21.4,stop,20
+coin,clover,clover,clover,5,30,reroll coin,37.049,stop,30
+coin,clover,clover,clover,4,30,reroll coin,35.561,stop,30
+coin,clover,clover,clover,3,30,reroll coin,33.889,stop,30
+coin,clover,clover,clover,2,30,reroll coin,32.01,stop,30
+coin,clover,clover,clover,1,30,stop,30,reroll coin,29.1
+blank,blank,blank,blank,5,0,stop,0,reroll blank,-0.892
+blank,blank,blank,blank,4,0,stop,0,reroll blank,-0.897
+blank,blank,blank,blank,3,0,stop,0,reroll blank,-0.9
+blank,blank,blank,blank,2,0,stop,0,reroll blank,-0.9
+blank,blank,blank,blank,1,0,stop,0,reroll blank,-0.9
+blank,blank,blank,triple,5,0,stop,0,reroll blank,-0.817
+blank,blank,blank,triple,4,0,stop,0,reroll blank,-0.859
+blank,blank,blank,triple,3,0,stop,0,reroll blank,-0.889
+blank,blank,blank,triple,2,0,stop,0,reroll blank,-0.9
+blank,blank,blank,triple,1,0,stop,0,reroll blank,-0.9
+blank,blank,blank,2x,5,0,stop,0,reroll blank,-0.742
+blank,blank,blank,2x,4,0,stop,0,reroll blank,-0.77
+blank,blank,blank,2x,3,0,stop,0,reroll blank,-0.788
+blank,blank,blank,2x,2,0,stop,0,reroll blank,-0.8
+blank,blank,blank,2x,1,0,stop,0,reroll blank,-0.8
+blank,blank,blank,snake,5,0,stop,0,reroll blank,-0.771
+blank,blank,blank,snake,4,0,stop,0,reroll blank,-0.777
+blank,blank,blank,snake,3,0,stop,0,reroll blank,-0.78
+blank,blank,blank,snake,2,0,stop,0,reroll blank,-0.789
+blank,blank,blank,snake,1,0,stop,0,reroll blank,-0.88
+blank,blank,blank,crown,5,0,stop,0,reroll blank,-0.821
+blank,blank,blank,crown,4,0,stop,0,reroll blank,-0.882
+blank,blank,blank,crown,3,0,stop,0,reroll blank,-0.9
+blank,blank,blank,crown,2,0,stop,0,reroll blank,-0.9
+blank,blank,blank,crown,1,0,stop,0,reroll blank,-0.9
+blank,blank,blank,net,5,0,stop,0,reroll blank,-0.54
+blank,blank,blank,net,4,0,stop,0,reroll blank,-0.575
+blank,blank,blank,net,3,0,stop,0,reroll blank,-0.59
+blank,blank,blank,net,2,0,stop,0,reroll blank,-0.596
+blank,blank,blank,net,1,0,stop,0,reroll blank,-0.6
+blank,blank,blank,clover,5,10,reroll blank,11.549,stop,10
+blank,blank,blank,clover,4,10,reroll blank,10.807,stop,10
+blank,blank,blank,clover,3,10,reroll blank,10.291,stop,10
+blank,blank,blank,clover,2,10,reroll blank,10.026,stop,10
+blank,blank,blank,clover,1,10,stop,10,reroll blank,9.1
+blank,blank,triple,triple,5,0,reroll blank,1.131,stop,0
+blank,blank,triple,triple,4,0,reroll blank,0.727,stop,0
+blank,blank,triple,triple,3,0,reroll blank,0.372,stop,0
+blank,blank,triple,triple,2,0,reroll blank,0.112,stop,0
+blank,blank,triple,triple,1,0,reroll blank,0.0,stop,0
+blank,blank,triple,2x,5,0,stop,0,reroll blank,-0.334
+blank,blank,triple,2x,4,0,stop,0,reroll blank,-0.492
+blank,blank,triple,2x,3,0,stop,0,reroll blank,-0.598
+blank,blank,triple,2x,2,0,stop,0,reroll blank,-0.7
+blank,blank,triple,2x,1,0,stop,0,reroll blank,-0.8
+blank,blank,triple,snake,5,0,stop,0,reroll blank,-0.678
+blank,blank,triple,snake,4,0,stop,0,reroll blank,-0.724
+blank,blank,triple,snake,3,0,stop,0,reroll blank,-0.761
+blank,blank,triple,snake,2,0,stop,0,reroll blank,-0.789
+blank,blank,triple,snake,1,0,stop,0,reroll blank,-0.88
+blank,blank,triple,crown,5,0,stop,0,reroll blank,-0.745
+blank,blank,triple,crown,4,0,stop,0,reroll blank,-0.843
+blank,blank,triple,crown,3,0,stop,0,reroll blank,-0.889
+blank,blank,triple,crown,2,0,stop,0,reroll blank,-0.9
+blank,blank,triple,crown,1,0,stop,0,reroll blank,-0.9
+blank,blank,triple,net,5,0,stop,0,reroll blank,-0.372
+blank,blank,triple,net,4,0,stop,0,reroll blank,-0.458
+blank,blank,triple,net,3,0,stop,0,reroll blank,-0.527
+blank,blank,triple,net,2,0,stop,0,reroll blank,-0.566
+blank,blank,triple,net,1,0,stop,0,reroll blank,-0.6
+blank,blank,triple,clover,5,10,reroll blank,11.881,reroll triple,11.549
+blank,blank,triple,clover,4,10,reroll blank,11.036,reroll triple,10.807
+blank,blank,triple,clover,3,10,reroll blank,10.39,reroll triple,10.291
+blank,blank,triple,clover,2,10,reroll blank,10.026,reroll triple,10.026
+blank,blank,triple,clover,1,10,stop,10,reroll blank,9.1
+blank,blank,2x,2x,5,0,stop,0,reroll blank,-0.369
+blank,blank,2x,2x,4,0,stop,0,reroll blank,-0.471
+blank,blank,2x,2x,3,0,stop,0,reroll blank,-0.521
+blank,blank,2x,2x,2,0,stop,0,reroll blank,-0.576
+blank,blank,2x,2x,1,0,stop,0,reroll blank,-0.6
+blank,blank,2x,snake,5,0,stop,0,reroll blank,-0.422
+blank,blank,2x,snake,4,0,stop,0,reroll blank,-0.494
+blank,blank,2x,snake,3,0,stop,0,reroll blank,-0.519
+blank,blank,2x,snake,2,0,stop,0,reroll blank,-0.552
+blank,blank,2x,snake,1,0,stop,0,reroll blank,-0.76
+blank,blank,2x,crown,5,0,stop,0,reroll blank,-0.655
+blank,blank,2x,crown,4,0,stop,0,reroll blank,-0.746
+blank,blank,2x,crown,3,0,stop,0,reroll blank,-0.788
+blank,blank,2x,crown,2,0,stop,0,reroll blank,-0.8
+blank,blank,2x,crown,1,0,stop,0,reroll blank,-0.8
+blank,blank,2x,net,5,0,reroll blank,0.722,stop,0
+blank,blank,2x,net,4,0,reroll blank,0.358,stop,0
+blank,blank,2x,net,3,0,reroll blank,0.084,stop,0
+blank,blank,2x,net,2,0,stop,0,reroll blank,-0.082
+blank,blank,2x,net,1,0,stop,0,reroll blank,-0.2
+blank,blank,2x,clover,5,20,reroll blank,26.174,stop,20
+blank,blank,2x,clover,4,20,reroll blank,24.387,stop,20
+blank,blank,2x,clover,3,20,reroll blank,22.707,stop,20
+blank,blank,2x,clover,2,20,reroll blank,21.192,stop,20
+blank,blank,2x,clover,1,20,stop,20,reroll blank,19.2
+blank,blank,snake,snake,5,0,stop,0,reroll blank,-0.651
+blank,blank,snake,snake,4,0,stop,0,reroll blank,-0.657
+blank,blank,snake,snake,3,0,stop,0,reroll blank,-0.675
+blank,blank,snake,snake,2,0,stop,0,reroll blank,-0.76
+blank,blank,snake,snake,1,0,stop,0,reroll blank,-0.76
+blank,blank,snake,crown,5,0,stop,0,reroll blank,-0.687
+blank,blank,snake,crown,4,0,stop,0,reroll blank,-0.753
+blank,blank,snake,crown,3,0,stop,0,reroll blank,-0.78
+blank,blank,snake,crown,2,0,stop,0,reroll blank,-0.789
+blank,blank,snake,crown,1,0,stop,0,reroll blank,-0.88
+blank,blank,snake,net,5,3,stop,3,reroll blank,2.837
+blank,blank,snake,net,4,3,stop,3,reroll blank,2.813
+blank,blank,snake,net,3,3,stop,3,reroll blank,2.784
+blank,blank,snake,net,2,3,stop,3,reroll blank,2.747
+blank,blank,snake,net,1,3,stop,3,reroll blank,2.7
+blank,blank,snake,clover,5,0,reroll blank,11.75,reroll snake,11.549
+blank,blank,snake,clover,4,0,reroll blank,10.928,reroll snake,10.807
+blank,blank,snake,clover,3,0,reroll snake,10.291,reroll blank,10.268
+blank,blank,snake,clover,2,0,reroll snake,10.026,reroll blank,8.484
+blank,blank,snake,clover,1,0,reroll snake,9.1,stop,0
+blank,blank,crown,crown,5,0,reroll blank,1.975,stop,0
+blank,blank,crown,crown,4,0,reroll blank,0.879,stop,0
+blank,blank,crown,crown,3,0,reroll blank,0.185,stop,0
+blank,blank,crown,crown,2,0,stop,0,reroll blank,-0.332
+blank,blank,crown,crown,1,0,stop,0,reroll blank,-0.9
+blank,blank,crown,net,5,0,stop,0,reroll blank,-0.427
+blank,blank,crown,net,4,0,stop,0,reroll blank,-0.536
+blank,blank,crown,net,3,0,stop,0,reroll blank,-0.59
+blank,blank,crown,net,2,0,stop,0,reroll blank,-0.596
+blank,blank,crown,net,1,0,stop,0,reroll blank,-0.6
+blank,blank,crown,clover,5,10,reroll blank,11.625,reroll crown,11.549
+blank,blank,crown,clover,4,10,reroll blank,10.83,reroll crown,10.807
+blank,blank,crown,clover,3,10,reroll blank,10.291,reroll crown,10.291
+blank,blank,crown,clover,2,10,reroll blank,10.026,reroll crown,10.026
+blank,blank,crown,clover,1,10,stop,10,reroll blank,9.1
+blank,blank,net,net,5,0,stop,0,reroll blank,-0.54
+blank,blank,net,net,4,0,stop,0,reroll blank,-0.575
+blank,blank,net,net,3,0,stop,0,reroll blank,-0.59
+blank,blank,net,net,2,0,stop,0,reroll blank,-0.596
+blank,blank,net,net,1,0,stop,0,reroll blank,-0.6
+blank,blank,net,clover,5,10,reroll blank,13.169,reroll net,11.549
+blank,blank,net,clover,4,10,reroll blank,12.382,reroll net,10.807
+blank,blank,net,clover,3,10,reroll blank,11.647,reroll net,10.291
+blank,blank,net,clover,2,10,reroll blank,10.98,reroll net,10.026
+blank,blank,net,clover,1,10,reroll blank,10.4,stop,10
+blank,blank,clover,clover,5,20,reroll blank,25.573,stop,20
+blank,blank,clover,clover,4,20,reroll blank,23.958,stop,20
+blank,blank,clover,clover,3,20,reroll blank,22.438,stop,20
+blank,blank,clover,clover,2,20,reroll blank,21.066,stop,20
+blank,blank,clover,clover,1,20,stop,20,reroll blank,19.1
+blank,triple,triple,triple,5,9,reroll blank,10.729,stop,9
+blank,triple,triple,triple,4,9,reroll blank,10.43,stop,9
+blank,triple,triple,triple,3,9,reroll blank,10.05,stop,9
+blank,triple,triple,triple,2,9,reroll blank,9.57,stop,9
+blank,triple,triple,triple,1,9,stop,9,reroll blank,8.7
+blank,triple,triple,2x,5,0,reroll blank,4.092,reroll 2x,1.131
+blank,triple,triple,2x,4,0,reroll blank,3.425,reroll 2x,0.727
+blank,triple,triple,2x,3,0,reroll blank,2.694,reroll 2x,0.372
+blank,triple,triple,2x,2,0,reroll blank,1.89,reroll 2x,0.112
+blank,triple,triple,2x,1,0,reroll blank,1.0,reroll 2x,0.0
+blank,triple,triple,snake,5,0,reroll blank,1.311,reroll snake,1.131
+blank,triple,triple,snake,4,0,reroll blank,0.903,reroll snake,0.727
+blank,triple,triple,snake,3,0,reroll blank,0.519,reroll snake,0.372
+blank,triple,triple,snake,2,0,reroll blank,0.19,reroll snake,0.112
+blank,triple,triple,snake,1,0,reroll snake,0.0,stop,0
+blank,triple,triple,crown,5,0,reroll blank,1.145,reroll crown,1.131
+blank,triple,triple,crown,4,0,reroll blank,0.727,reroll crown,0.727
+blank,triple,triple,crown,3,0,reroll blank,0.372,reroll crown,0.372
+blank,triple,triple,crown,2,0,reroll blank,0.112,reroll crown,0.112
+blank,triple,triple,crown,1,0,reroll blank,0.0,reroll crown,0.0
+blank,triple,triple,net,5,0,reroll blank,1.758,reroll net,1.131
+blank,triple,triple,net,4,0,reroll blank,1.368,reroll net,0.727
+blank,triple,triple,net,3,0,reroll blank,0.978,reroll net,0.372
+blank,triple,triple,net,2,0,reroll blank,0.611,reroll net,0.112
+blank,triple,triple,net,1,0,reroll blank,0.3,reroll net,0.0
+blank,triple,triple,clover,5,10,reroll blank,13.707,reroll triple,11.881
+blank,triple,triple,clover,4,10,reroll blank,12.822,reroll triple,11.036
+blank,triple,triple,clover,3,10,reroll blank,11.933,reroll triple,10.39
+blank,triple,triple,clover,2,10,reroll blank,11.016,reroll triple,10.026
+blank,triple,triple,clover,1,10,reroll blank,10.0,stop,10
+blank,triple,2x,2x,5,0,stop,0,reroll blank,-0.027
+blank,triple,2x,2x,4,0,stop,0,reroll blank,-0.201
+blank,triple,2x,2x,3,0,stop,0,reroll blank,-0.332
+blank,triple,2x,2x,2,0,stop,0,reroll blank,-0.476
+blank,triple,2x,2x,1,0,stop,0,reroll blank,-0.6
+blank,triple,2x,snake,5,0,stop,0,reroll blank,-0.074
+blank,triple,2x,snake,4,0,stop,0,reroll blank,-0.225
+blank,triple,2x,snake,3,0,stop,0,reroll blank,-0.33
+blank,triple,2x,snake,2,0,stop,0,reroll blank,-0.452
+blank,triple,2x,snake,1,0,stop,0,reroll blank,-0.76
+blank,triple,2x,crown,5,0,stop,0,reroll blank,-0.249
+blank,triple,2x,crown,4,0,stop,0,reroll blank,-0.469
+blank,triple,2x,crown,3,0,stop,0,reroll blank,-0.598
+blank,triple,2x,crown,2,0,stop,0,reroll blank,-0.7
+blank,triple,2x,crown,1,0,stop,0,reroll blank,-0.8
+blank,triple,2x,net,5,0,reroll blank,1.118,reroll triple,0.722
+blank,triple,2x,net,4,0,reroll blank,0.675,reroll triple,0.358
+blank,triple,2x,net,3,0,reroll blank,0.279,reroll triple,0.084
+blank,triple,2x,net,2,0,reroll blank,0.018,stop,0
+blank,triple,2x,net,1,0,stop,0,reroll blank,-0.2
+blank,triple,2x,clover,5,20,reroll blank,26.174,reroll triple,26.174
+blank,triple,2x,clover,4,20,reroll blank,24.387,reroll triple,24.387
+blank,triple,2x,clover,3,20,reroll blank,22.707,reroll triple,22.707
+blank,triple,2x,clover,2,20,reroll blank,21.192,reroll triple,21.192
+blank,triple,2x,clover,1,20,stop,20,reroll blank,19.2
+blank,triple,snake,snake,5,0,stop,0,reroll blank,-0.558
+blank,triple,snake,snake,4,0,stop,0,reroll blank,-0.604
+blank,triple,snake,snake,3,0,stop,0,reroll blank,-0.655
+blank,triple,snake,snake,2,0,stop,0,reroll blank,-0.76
+blank,triple,snake,snake,1,0,stop,0,reroll blank,-0.76
+blank,triple,snake,crown,5,0,stop,0,reroll blank,-0.594
+blank,triple,snake,crown,4,0,stop,0,reroll blank,-0.7
+blank,triple,snake,crown,3,0,stop,0,reroll blank,-0.761
+blank,triple,snake,crown,2,0,stop,0,reroll blank,-0.789
+blank,triple,snake,crown,1,0,stop,0,reroll blank,-0.88
+blank,triple,snake,net,5,3,stop,3,reroll blank,2.837
+blank,triple,snake,net,4,3,stop,3,reroll blank,2.813
+blank,triple,snake,net,3,3,stop,3,reroll blank,2.784
+blank,triple,snake,net,2,3,stop,3,reroll blank,2.747
+blank,triple,snake,net,1,3,stop,3,reroll blank,2.7
+blank,triple,snake,clover,5,0,reroll blank,12.031,reroll snake,11.881
+blank,triple,snake,clover,4,0,reroll blank,11.156,reroll snake,11.036
+blank,triple,snake,clover,3,0,reroll snake,10.39,reroll blank,10.376
+blank,triple,snake,clover,2,0,reroll snake,10.026,reroll blank,8.574
+blank,triple,snake,clover,1,0,reroll snake,9.1,stop,0
+blank,triple,crown,crown,5,0,reroll blank,1.981,reroll triple,1.975
+blank,triple,crown,crown,4,0,reroll blank,0.9,reroll triple,0.879
+blank,triple,crown,crown,3,0,reroll blank,0.196,reroll triple,0.185
+blank,triple,crown,crown,2,0,stop,0,reroll blank,-0.332
+blank,triple,crown,crown,1,0,stop,0,reroll blank,-0.9
+blank,triple,crown,net,5,0,stop,0,reroll blank,-0.261
+blank,triple,crown,net,4,0,stop,0,reroll blank,-0.418
+blank,triple,crown,net,3,0,stop,0,reroll blank,-0.527
+blank,triple,crown,net,2,0,stop,0,reroll blank,-0.566
+blank,triple,crown,net,1,0,stop,0,reroll blank,-0.6
+blank,triple,crown,clover,5,10,reroll blank,11.934,reroll crown,11.881
+blank,triple,crown,clover,4,10,reroll blank,11.051,reroll crown,11.036
+blank,triple,crown,clover,3,10,reroll blank,10.39,reroll crown,10.39
+blank,triple,crown,clover,2,10,reroll blank,10.026,reroll triple,10.026
+blank,triple,crown,clover,1,10,stop,10,reroll blank,9.1
+blank,triple,net,net,5,0,stop,0,reroll blank,-0.372
+blank,triple,net,net,4,0,stop,0,reroll blank,-0.458
+blank,triple,net,net,3,0,stop,0,reroll blank,-0.527
+blank,triple,net,net,2,0,stop,0,reroll blank,-0.566
+blank,triple,net,net,1,0,stop,0,reroll blank,-0.6
+blank,triple,net,clover,5,10,reroll blank,13.222,reroll triple,13.169
+blank,triple,net,clover,4,10,reroll blank,12.411,reroll triple,12.382
+blank,triple,net,clover,3,10,reroll blank,11.65,reroll triple,11.647
+blank,triple,net,clover,2,10,reroll blank,10.98,reroll triple,10.98
+blank,triple,net,clover,1,10,reroll blank,10.4,reroll triple,10.4
+blank,triple,clover,clover,5,20,reroll blank,25.573,reroll triple,25.573
+blank,triple,clover,clover,4,20,reroll blank,23.958,reroll triple,23.958
+blank,triple,clover,clover,3,20,reroll blank,22.438,reroll triple,22.438
+blank,triple,clover,clover,2,20,reroll blank,21.066,reroll triple,21.066
+blank,triple,clover,clover,1,20,stop,20,reroll blank,19.1
+blank,2x,2x,2x,5,0,stop,0,reroll blank,-0.06
+blank,2x,2x,2x,4,0,stop,0,reroll blank,-0.134
+blank,2x,2x,2x,3,0,stop,0,reroll blank,-0.155
+blank,2x,2x,2x,2,0,stop,0,reroll blank,-0.176
+blank,2x,2x,2x,1,0,stop,0,reroll blank,-0.2
+blank,2x,2x,snake,5,0,reroll blank,0.026,stop,0
+blank,2x,2x,snake,4,0,stop,0,reroll blank,-0.056
+blank,2x,2x,snake,3,0,stop,0,reroll blank,-0.087
+blank,2x,2x,snake,2,0,stop,0,reroll blank,-0.126
+blank,2x,2x,snake,1,0,stop,0,reroll blank,-0.52
+blank,2x,2x,crown,5,0,stop,0,reroll blank,-0.284
+blank,2x,2x,crown,4,0,stop,0,reroll blank,-0.447
+blank,2x,2x,crown,3,0,stop,0,reroll blank,-0.521
+blank,2x,2x,crown,2,0,stop,0,reroll blank,-0.576
+blank,2x,2x,crown,1,0,stop,0,reroll blank,-0.6
+blank,2x,2x,net,5,0,reroll blank,2.583,reroll 2x,0.722
+blank,2x,2x,net,4,0,reroll blank,2.126,reroll 2x,0.358
+blank,2x,2x,net,3,0,reroll blank,1.643,reroll 2x,0.084
+blank,2x,2x,net,2,0,reroll blank,1.134,stop,0
+blank,2x,2x,net,1,0,reroll blank,0.6,stop,0
+blank,2x,2x,clover,5,40,reroll blank,51.474,stop,40
+blank,2x,2x,clover,4,40,reroll blank,49.072,stop,40
+blank,2x,2x,clover,3,40,reroll blank,46.373,stop,40
+blank,2x,2x,clover,2,40,reroll blank,43.34,stop,40
+blank,2x,2x,clover,1,40,stop,40,reroll blank,39.4
+blank,2x,snake,snake,5,0,stop,0,reroll blank,-0.228
+blank,2x,snake,snake,4,0,stop,0,reroll blank,-0.294
+blank,2x,snake,snake,3,0,stop,0,reroll blank,-0.332
+blank,2x,snake,snake,2,0,stop,0,reroll blank,-0.52
+blank,2x,snake,snake,1,0,stop,0,reroll blank,-0.52
+blank,2x,snake,crown,5,0,stop,0,reroll blank,-0.336
+blank,2x,snake,crown,4,0,stop,0,reroll blank,-0.47
+blank,2x,snake,crown,3,0,stop,0,reroll blank,-0.519
+blank,2x,snake,crown,2,0,stop,0,reroll blank,-0.552
+blank,2x,snake,crown,1,0,stop,0,reroll blank,-0.76
+blank,2x,snake,net,5,6,reroll blank,7.321,stop,6
+blank,2x,snake,net,4,6,reroll blank,7.163,stop,6
+blank,2x,snake,net,3,6,reroll blank,6.966,stop,6
+blank,2x,snake,net,2,6,reroll blank,6.716,stop,6
+blank,2x,snake,net,1,6,reroll blank,6.4,stop,6
+blank,2x,snake,clover,5,0,reroll blank,26.202,reroll snake,26.174
+blank,2x,snake,clover,4,0,reroll blank,24.425,reroll snake,24.387
+blank,2x,snake,clover,3,0,reroll snake,22.707,reroll blank,22.577
+blank,2x,snake,clover,2,0,reroll snake,21.192,reroll blank,18.776
+blank,2x,snake,clover,1,0,reroll snake,19.2,reroll blank,0.04
+blank,2x,crown,crown,5,0,reroll blank,2.218,reroll 2x,1.975
+blank,2x,crown,crown,4,0,reroll blank,1.064,reroll 2x,0.879
+blank,2x,crown,crown,3,0,reroll blank,0.297,reroll 2x,0.185
+blank,2x,crown,crown,2,0,stop,0,reroll blank,-0.232
+blank,2x,crown,crown,1,0,stop,0,reroll blank,-0.8
+blank,2x,crown,net,5,0,reroll blank,0.811,reroll crown,0.722
+blank,2x,crown,net,4,0,reroll blank,0.391,reroll crown,0.358
+blank,2x,crown,net,3,0,reroll blank,0.084,reroll crown,0.084
+blank,2x,crown,net,2,0,stop,0,reroll blank,-0.082
+blank,2x,crown,net,1,0,stop,0,reroll blank,-0.2
+blank,2x,crown,clover,5,20,reroll blank,26.174,reroll crown,26.174
+blank,2x,crown,clover,4,20,reroll blank,24.387,reroll crown,24.387
+blank,2x,crown,clover,3,20,reroll blank,22.707,reroll crown,22.707
+blank,2x,crown,clover,2,20,reroll blank,21.192,reroll crown,21.192
+blank,2x,crown,clover,1,20,stop,20,reroll blank,19.2
+blank,2x,net,net,5,0,reroll blank,0.722,reroll net,0.722
+blank,2x,net,net,4,0,reroll blank,0.358,reroll net,0.358
+blank,2x,net,net,3,0,reroll blank,0.084,reroll net,0.084
+blank,2x,net,net,2,0,stop,0,reroll blank,-0.082
+blank,2x,net,net,1,0,stop,0,reroll blank,-0.2
+blank,2x,net,clover,5,20,reroll blank,27.727,reroll net,26.174
+blank,2x,net,clover,4,20,reroll blank,26.218,reroll net,24.387
+blank,2x,net,clover,3,20,reroll blank,24.711,reroll net,22.707
+blank,2x,net,clover,2,20,reroll blank,23.222,reroll net,21.192
+blank,2x,net,clover,1,20,reroll blank,21.8,stop,20
+blank,2x,clover,clover,5,40,reroll blank,50.782,stop,40
+blank,2x,clover,clover,4,40,reroll blank,48.519,stop,40
+blank,2x,clover,clover,3,40,reroll blank,45.977,stop,40
+blank,2x,clover,clover,2,40,reroll blank,43.12,stop,40
+blank,2x,clover,clover,1,40,stop,40,reroll blank,39.2
+blank,snake,snake,snake,5,0,stop,0,reroll blank,-0.533
+blank,snake,snake,snake,4,0,stop,0,reroll blank,-0.558
+blank,snake,snake,snake,3,0,stop,0,reroll blank,-0.64
+blank,snake,snake,snake,2,0,stop,0,reroll blank,-0.64
+blank,snake,snake,snake,1,0,stop,0,reroll blank,-0.64
+blank,snake,snake,crown,5,0,stop,0,reroll blank,-0.567
+blank,snake,snake,crown,4,0,stop,0,reroll blank,-0.633
+blank,snake,snake,crown,3,0,stop,0,reroll blank,-0.675
+blank,snake,snake,crown,2,0,stop,0,reroll blank,-0.76
+blank,snake,snake,crown,1,0,stop,0,reroll blank,-0.76
+blank,snake,snake,net,5,6,reroll blank,6.0,stop,6
+blank,snake,snake,net,4,6,reroll blank,6.0,stop,6
+blank,snake,snake,net,3,6,reroll blank,6.0,stop,6
+blank,snake,snake,net,2,6,reroll blank,6.0,stop,6
+blank,snake,snake,net,1,6,reroll blank,6.0,stop,6
+blank,snake,snake,clover,5,0,reroll blank,11.769,reroll snake,11.75
+blank,snake,snake,clover,4,0,reroll snake,10.928,reroll blank,10.744
+blank,snake,snake,clover,3,0,reroll snake,10.268,reroll blank,8.155
+blank,snake,snake,clover,2,0,reroll snake,8.484,stop,0
+blank,snake,snake,clover,1,0,stop,0,reroll blank,-0.36
+blank,snake,crown,crown,5,0,reroll blank,2.144,reroll snake,1.975
+blank,snake,crown,crown,4,0,reroll blank,1.049,reroll snake,0.879
+blank,snake,crown,crown,3,0,reroll blank,0.305,reroll snake,0.185
+blank,snake,crown,crown,2,0,stop,0,reroll blank,-0.221
+blank,snake,crown,crown,1,0,stop,0,reroll blank,-0.88
+blank,snake,crown,net,5,3,stop,3,reroll blank,2.837
+blank,snake,crown,net,4,3,stop,3,reroll blank,2.813
+blank,snake,crown,net,3,3,stop,3,reroll blank,2.784
+blank,snake,crown,net,2,3,stop,3,reroll blank,2.747
+blank,snake,crown,net,1,3,stop,3,reroll blank,2.7
+blank,snake,crown,clover,5,0,reroll blank,11.815,reroll crown,11.75
+blank,snake,crown,clover,4,0,reroll blank,10.951,reroll crown,10.928
+blank,snake,crown,clover,3,0,reroll snake,10.291,reroll blank,10.268
+blank,snake,crown,clover,2,0,reroll snake,10.026,reroll blank,8.484
+blank,snake,crown,clover,1,0,reroll snake,9.1,stop,0
+blank,snake,net,net,5,3,stop,3,reroll blank,2.837
+blank,snake,net,net,4,3,stop,3,reroll blank,2.813
+blank,snake,net,net,3,3,stop,3,reroll blank,2.784
+blank,snake,net,net,2,3,stop,3,reroll blank,2.747
+blank,snake,net,net,1,3,stop,3,reroll blank,2.7
+blank,snake,net,clover,5,13,reroll blank,15.356,reroll snake,13.169
+blank,snake,net,clover,4,13,reroll blank,15.042,stop,13
+blank,snake,net,clover,3,13,reroll blank,14.69,stop,13
+blank,snake,net,clover,2,13,reroll blank,14.253,stop,13
+blank,snake,net,clover,1,13,reroll blank,13.7,stop,13
+blank,snake,clover,clover,5,0,reroll snake,25.573,reroll blank,25.571
+blank,snake,clover,clover,4,0,reroll snake,23.958,reroll blank,23.934
+blank,snake,clover,clover,3,0,reroll snake,22.438,reroll blank,22.197
+blank,snake,clover,clover,2,0,reroll snake,21.066,reroll blank,18.456
+blank,snake,clover,clover,1,0,reroll snake,19.1,stop,0
+blank,crown,crown,crown,5,0,reroll blank,29.925,reroll crown,1.975
+blank,crown,crown,crown,4,0,reroll blank,24.918,reroll crown,0.879
+blank,crown,crown,crown,3,0,reroll blank,19.476,reroll crown,0.185
+blank,crown,crown,crown,2,0,reroll blank,13.561,stop,0
+blank,crown,crown,crown,1,0,reroll blank,7.1,stop,0
+blank,crown,crown,net,5,0,reroll blank,2.531,reroll net,1.975
+blank,crown,crown,net,4,0,reroll blank,1.375,reroll net,0.879
+blank,crown,crown,net,3,0,reroll blank,0.495,reroll net,0.185
+blank,crown,crown,net,2,0,stop,0,reroll blank,-0.028
+blank,crown,crown,net,1,0,stop,0,reroll blank,-0.6
+blank,crown,crown,clover,5,10,reroll blank,13.149,reroll crown,11.625
+blank,crown,crown,clover,4,10,reroll blank,11.665,reroll crown,10.83
+blank,crown,crown,clover,3,10,reroll blank,10.574,reroll crown,10.291
+blank,crown,crown,clover,2,10,reroll blank,10.026,reroll crown,10.026
+blank,crown,crown,clover,1,10,stop,10,reroll blank,9.1
+blank,crown,net,net,5,0,stop,0,reroll blank,-0.427
+blank,crown,net,net,4,0,stop,0,reroll blank,-0.536
+blank,crown,net,net,3,0,stop,0,reroll blank,-0.59
+blank,crown,net,net,2,0,stop,0,reroll blank,-0.596
+blank,crown,net,net,1,0,stop,0,reroll blank,-0.6
+blank,crown,net,clover,5,10,reroll blank,13.169,reroll crown,13.169
+blank,crown,net,clover,4,10,reroll blank,12.382,reroll crown,12.382
+blank,crown,net,clover,3,10,reroll blank,11.647,reroll crown,11.647
+blank,crown,net,clover,2,10,reroll blank,10.98,reroll crown,10.98
+blank,crown,net,clover,1,10,reroll blank,10.4,reroll crown,10.4
+blank,crown,clover,clover,5,20,reroll blank,25.573,reroll crown,25.573
+blank,crown,clover,clover,4,20,reroll blank,23.958,reroll crown,23.958
+blank,crown,clover,clover,3,20,reroll blank,22.438,reroll crown,22.438
+blank,crown,clover,clover,2,20,reroll blank,21.066,reroll crown,21.066
+blank,crown,clover,clover,1,20,stop,20,reroll blank,19.1
+blank,net,net,net,5,0,stop,0,reroll blank,-0.54
+blank,net,net,net,4,0,stop,0,reroll blank,-0.575
+blank,net,net,net,3,0,stop,0,reroll blank,-0.59
+blank,net,net,net,2,0,stop,0,reroll blank,-0.596
+blank,net,net,net,1,0,stop,0,reroll blank,-0.6
+blank,net,net,clover,5,10,reroll blank,13.169,reroll net,13.169
+blank,net,net,clover,4,10,reroll blank,12.382,reroll net,12.382
+blank,net,net,clover,3,10,reroll blank,11.647,reroll net,11.647
+blank,net,net,clover,2,10,reroll blank,10.98,reroll net,10.98
+blank,net,net,clover,1,10,reroll blank,10.4,reroll net,10.4
+blank,net,clover,clover,5,20,reroll blank,26.493,reroll net,25.573
+blank,net,clover,clover,4,20,reroll blank,25.04,reroll net,23.958
+blank,net,clover,clover,3,20,reroll blank,23.712,reroll net,22.438
+blank,net,clover,clover,2,20,reroll blank,22.506,reroll net,21.066
+blank,net,clover,clover,1,20,reroll blank,21.4,stop,20
+blank,clover,clover,clover,5,30,reroll blank,37.049,stop,30
+blank,clover,clover,clover,4,30,reroll blank,35.561,stop,30
+blank,clover,clover,clover,3,30,reroll blank,33.889,stop,30
+blank,clover,clover,clover,2,30,reroll blank,32.01,stop,30
+blank,clover,clover,clover,1,30,stop,30,reroll blank,29.1
+triple,triple,triple,triple,5,15,stop,15,reroll triple,10.729
+triple,triple,triple,triple,4,15,stop,15,reroll triple,10.43
+triple,triple,triple,triple,3,15,stop,15,reroll triple,10.05
+triple,triple,triple,triple,2,15,stop,15,reroll triple,9.57
+triple,triple,triple,triple,1,15,stop,15,reroll triple,8.7
+triple,triple,triple,2x,5,18,stop,18,reroll 2x,10.729
+triple,triple,triple,2x,4,18,stop,18,reroll 2x,10.43
+triple,triple,triple,2x,3,18,stop,18,reroll 2x,10.05
+triple,triple,triple,2x,2,18,stop,18,reroll 2x,9.57
+triple,triple,triple,2x,1,18,stop,18,reroll 2x,8.7
+triple,triple,triple,snake,5,0,reroll snake,10.729,reroll triple,1.311
+triple,triple,triple,snake,4,0,reroll snake,10.43,reroll triple,0.903
+triple,triple,triple,snake,3,0,reroll snake,10.05,reroll triple,0.519
+triple,triple,triple,snake,2,0,reroll snake,9.57,reroll triple,0.19
+triple,triple,triple,snake,1,0,reroll snake,8.7,stop,0
+triple,triple,triple,crown,5,9,reroll crown,10.729,stop,9
+triple,triple,triple,crown,4,9,reroll crown,10.43,stop,9
+triple,triple,triple,crown,3,9,reroll crown,10.05,stop,9
+triple,triple,triple,crown,2,9,reroll crown,9.57,stop,9
+triple,triple,triple,crown,1,9,stop,9,reroll crown,8.7
+triple,triple,triple,net,5,9,reroll net,10.729,stop,9
+triple,triple,triple,net,4,9,reroll net,10.43,stop,9
+triple,triple,triple,net,3,9,reroll net,10.05,stop,9
+triple,triple,triple,net,2,9,reroll net,9.57,stop,9
+triple,triple,triple,net,1,9,stop,9,reroll net,8.7
+triple,triple,triple,clover,5,19,stop,19,reroll triple,13.707
+triple,triple,triple,clover,4,19,stop,19,reroll triple,12.822
+triple,triple,triple,clover,3,19,stop,19,reroll triple,11.933
+triple,triple,triple,clover,2,19,stop,19,reroll triple,11.016
+triple,triple,triple,clover,1,19,stop,19,reroll triple,10.0
+triple,triple,2x,2x,5,0,reroll 2x,4.092,stop,0
+triple,triple,2x,2x,4,0,reroll 2x,3.425,stop,0
+triple,triple,2x,2x,3,0,reroll 2x,2.694,stop,0
+triple,triple,2x,2x,2,0,reroll 2x,1.89,stop,0
+triple,triple,2x,2x,1,0,reroll 2x,1.0,stop,0
+triple,triple,2x,snake,5,0,reroll snake,4.092,reroll 2x,1.311
+triple,triple,2x,snake,4,0,reroll snake,3.425,reroll 2x,0.903
+triple,triple,2x,snake,3,0,reroll snake,2.694,reroll 2x,0.519
+triple,triple,2x,snake,2,0,reroll snake,1.89,reroll 2x,0.19
+triple,triple,2x,snake,1,0,reroll snake,1.0,stop,0
+triple,triple,2x,crown,5,0,reroll crown,4.092,reroll 2x,1.145
+triple,triple,2x,crown,4,0,reroll crown,3.425,reroll 2x,0.727
+triple,triple,2x,crown,3,0,reroll crown,2.694,reroll 2x,0.372
+triple,triple,2x,crown,2,0,reroll crown,1.89,reroll 2x,0.112
+triple,triple,2x,crown,1,0,reroll crown,1.0,reroll 2x,0.0
+triple,triple,2x,net,5,0,reroll net,4.092,reroll 2x,1.758
+triple,triple,2x,net,4,0,reroll net,3.425,reroll 2x,1.368
+triple,triple,2x,net,3,0,reroll net,2.694,reroll 2x,0.978
+triple,triple,2x,net,2,0,reroll net,1.89,reroll 2x,0.611
+triple,triple,2x,net,1,0,reroll net,1.0,reroll 2x,0.3
+triple,triple,2x,clover,5,20,reroll triple,26.174,stop,20
+triple,triple,2x,clover,4,20,reroll triple,24.387,stop,20
+triple,triple,2x,clover,3,20,reroll triple,22.707,stop,20
+triple,triple,2x,clover,2,20,reroll triple,21.192,stop,20
+triple,triple,2x,clover,1,20,stop,20,reroll triple,19.2
+triple,triple,snake,snake,5,0,reroll snake,1.311,stop,0
+triple,triple,snake,snake,4,0,reroll snake,0.903,stop,0
+triple,triple,snake,snake,3,0,reroll snake,0.519,stop,0
+triple,triple,snake,snake,2,0,reroll snake,0.19,stop,0
+triple,triple,snake,snake,1,0,stop,0,reroll triple,-0.76
+triple,triple,snake,crown,5,0,reroll crown,1.311,reroll snake,1.145
+triple,triple,snake,crown,4,0,reroll crown,0.903,reroll snake,0.727
+triple,triple,snake,crown,3,0,reroll crown,0.519,reroll snake,0.372
+triple,triple,snake,crown,2,0,reroll crown,0.19,reroll snake,0.112
+triple,triple,snake,crown,1,0,reroll snake,0.0,stop,0
+triple,triple,snake,net,5,3,stop,3,reroll triple,2.837
+triple,triple,snake,net,4,3,stop,3,reroll triple,2.813
+triple,triple,snake,net,3,3,stop,3,reroll triple,2.784
+triple,triple,snake,net,2,3,stop,3,reroll triple,2.747
+triple,triple,snake,net,1,3,stop,3,reroll triple,2.7
+triple,triple,snake,clover,5,0,reroll snake,13.707,reroll triple,12.031
+triple,triple,snake,clover,4,0,reroll snake,12.822,reroll triple,11.156
+triple,triple,snake,clover,3,0,reroll snake,11.933,reroll triple,10.376
+triple,triple,snake,clover,2,0,reroll snake,11.016,reroll triple,8.574
+triple,triple,snake,clover,1,0,reroll snake,10.0,stop,0
+triple,triple,crown,crown,5,0,reroll triple,1.981,reroll crown,1.145
+triple,triple,crown,crown,4,0,reroll triple,0.9,reroll crown,0.727
+triple,triple,crown,crown,3,0,reroll crown,0.372,reroll triple,0.196
+triple,triple,crown,crown,2,0,reroll crown,0.112,stop,0
+triple,triple,crown,crown,1,0,reroll crown,0.0,stop,0
+triple,triple,crown,net,5,0,reroll crown,1.758,reroll net,1.145
+triple,triple,crown,net,4,0,reroll crown,1.368,reroll net,0.727
+triple,triple,crown,net,3,0,reroll crown,0.978,reroll net,0.372
+triple,triple,crown,net,2,0,reroll crown,0.611,reroll net,0.112
+triple,triple,crown,net,1,0,reroll crown,0.3,reroll net,0.0
+triple,triple,crown,clover,5,10,reroll crown,13.707,reroll triple,11.934
+triple,triple,crown,clover,4,10,reroll crown,12.822,reroll triple,11.051
+triple,triple,crown,clover,3,10,reroll crown,11.933,reroll triple,10.39
+triple,triple,crown,clover,2,10,reroll crown,11.016,reroll triple,10.026
+triple,triple,crown,clover,1,10,reroll crown,10.0,stop,10
+triple,triple,net,net,5,0,reroll net,1.758,stop,0
+triple,triple,net,net,4,0,reroll net,1.368,stop,0
+triple,triple,net,net,3,0,reroll net,0.978,stop,0
+triple,triple,net,net,2,0,reroll net,0.611,stop,0
+triple,triple,net,net,1,0,reroll net,0.3,stop,0
+triple,triple,net,clover,5,10,reroll net,13.707,reroll triple,13.222
+triple,triple,net,clover,4,10,reroll net,12.822,reroll triple,12.411
+triple,triple,net,clover,3,10,reroll net,11.933,reroll triple,11.65
+triple,triple,net,clover,2,10,reroll net,11.016,reroll triple,10.98
+triple,triple,net,clover,1,10,reroll triple,10.4,reroll net,10.0
+triple,triple,clover,clover,5,20,reroll triple,25.573,stop,20
+triple,triple,clover,clover,4,20,reroll triple,23.958,stop,20
+triple,triple,clover,clover,3,20,reroll triple,22.438,stop,20
+triple,triple,clover,clover,2,20,reroll triple,21.066,stop,20
+triple,triple,clover,clover,1,20,stop,20,reroll triple,19.1
+triple,2x,2x,2x,5,0,stop,0,reroll 2x,-0.027
+triple,2x,2x,2x,4,0,stop,0,reroll triple,-0.134
+triple,2x,2x,2x,3,0,stop,0,reroll triple,-0.155
+triple,2x,2x,2x,2,0,stop,0,reroll triple,-0.176
+triple,2x,2x,2x,1,0,stop,0,reroll triple,-0.2
+triple,2x,2x,snake,5,0,reroll triple,0.026,stop,0
+triple,2x,2x,snake,4,0,stop,0,reroll triple,-0.056
+triple,2x,2x,snake,3,0,stop,0,reroll triple,-0.087
+triple,2x,2x,snake,2,0,stop,0,reroll triple,-0.126
+triple,2x,2x,snake,1,0,stop,0,reroll triple,-0.52
+triple,2x,2x,crown,5,0,stop,0,reroll crown,-0.027
+triple,2x,2x,crown,4,0,stop,0,reroll crown,-0.201
+triple,2x,2x,crown,3,0,stop,0,reroll crown,-0.332
+triple,2x,2x,crown,2,0,stop,0,reroll crown,-0.476
+triple,2x,2x,crown,1,0,stop,0,reroll triple,-0.6
+triple,2x,2x,net,5,0,reroll triple,2.583,reroll 2x,1.118
+triple,2x,2x,net,4,0,reroll triple,2.126,reroll 2x,0.675
+triple,2x,2x,net,3,0,reroll triple,1.643,reroll 2x,0.279
+triple,2x,2x,net,2,0,reroll triple,1.134,reroll 2x,0.018
+triple,2x,2x,net,1,0,reroll triple,0.6,stop,0
+triple,2x,2x,clover,5,40,reroll triple,51.474,stop,40
+triple,2x,2x,clover,4,40,reroll triple,49.072,stop,40
+triple,2x,2x,clover,3,40,reroll triple,46.373,stop,40
+triple,2x,2x,clover,2,40,reroll triple,43.34,stop,40
+triple,2x,2x,clover,1,40,stop,40,reroll triple,39.4
+triple,2x,snake,snake,5,0,stop,0,reroll snake,-0.074
+triple,2x,snake,snake,4,0,stop,0,reroll snake,-0.225
+triple,2x,snake,snake,3,0,stop,0,reroll snake,-0.33
+triple,2x,snake,snake,2,0,stop,0,reroll snake,-0.452
+triple,2x,snake,snake,1,0,stop,0,reroll triple,-0.52
+triple,2x,snake,crown,5,0,stop,0,reroll crown,-0.074
+triple,2x,snake,crown,4,0,stop,0,reroll crown,-0.225
+triple,2x,snake,crown,3,0,stop,0,reroll crown,-0.33
+triple,2x,snake,crown,2,0,stop,0,reroll crown,-0.452
+triple,2x,snake,crown,1,0,stop,0,reroll triple,-0.76
+triple,2x,snake,net,5,6,reroll triple,7.321,stop,6
+triple,2x,snake,net,4,6,reroll triple,7.163,stop,6
+triple,2x,snake,net,3,6,reroll triple,6.966,stop,6
+triple,2x,snake,net,2,6,reroll triple,6.716,stop,6
+triple,2x,snake,net,1,6,reroll triple,6.4,stop,6
+triple,2x,snake,clover,5,0,reroll triple,26.202,reroll snake,26.174
+triple,2x,snake,clover,4,0,reroll triple,24.425,reroll snake,24.387
+triple,2x,snake,clover,3,0,reroll snake,22.707,reroll triple,22.577
+triple,2x,snake,clover,2,0,reroll snake,21.192,reroll triple,18.776
+triple,2x,snake,clover,1,0,reroll snake,19.2,reroll triple,0.04
+triple,2x,crown,crown,5,0,reroll triple,2.218,reroll 2x,1.981
+triple,2x,crown,crown,4,0,reroll triple,1.064,reroll 2x,0.9
+triple,2x,crown,crown,3,0,reroll triple,0.297,reroll 2x,0.196
+triple,2x,crown,crown,2,0,stop,0,reroll triple,-0.232
+triple,2x,crown,crown,1,0,stop,0,reroll triple,-0.8
+triple,2x,crown,net,5,0,reroll crown,1.118,reroll triple,0.811
+triple,2x,crown,net,4,0,reroll crown,0.675,reroll triple,0.391
+triple,2x,crown,net,3,0,reroll crown,0.279,reroll triple,0.084
+triple,2x,crown,net,2,0,reroll crown,0.018,stop,0
+triple,2x,crown,net,1,0,stop,0,reroll triple,-0.2
+triple,2x,crown,clover,5,20,reroll triple,26.174,reroll crown,26.174
+triple,2x,crown,clover,4,20,reroll triple,24.387,reroll crown,24.387
+triple,2x,crown,clover,3,20,reroll triple,22.707,reroll crown,22.707
+triple,2x,crown,clover,2,20,reroll triple,21.192,reroll crown,21.192
+triple,2x,crown,clover,1,20,stop,20,reroll triple,19.2
+triple,2x,net,net,5,0,reroll net,1.118,reroll triple,0.722
+triple,2x,net,net,4,0,reroll net,0.675,reroll triple,0.358
+triple,2x,net,net,3,0,reroll net,0.279,reroll triple,0.084
+triple,2x,net,net,2,0,reroll net,0.018,stop,0
+triple,2x,net,net,1,0,stop,0,reroll triple,-0.2
+triple,2x,net,clover,5,20,reroll triple,27.727,reroll net,26.174
+triple,2x,net,clover,4,20,reroll triple,26.218,reroll net,24.387
+triple,2x,net,clover,3,20,reroll triple,24.711,reroll net,22.707
+triple,2x,net,clover,2,20,reroll triple,23.222,reroll net,21.192
+triple,2x,net,clover,1,20,reroll triple,21.8,stop,20
+triple,2x,clover,clover,5,40,reroll triple,50.782,stop,40
+triple,2x,clover,clover,4,40,reroll triple,48.519,stop,40
+triple,2x,clover,clover,3,40,reroll triple,45.977,stop,40
+triple,2x,clover,clover,2,40,reroll triple,43.12,stop,40
+triple,2x,clover,clover,1,40,stop,40,reroll triple,39.2
+triple,snake,snake,snake,5,0,stop,0,reroll triple,-0.533
+triple,snake,snake,snake,4,0,stop,0,reroll triple,-0.558
+triple,snake,snake,snake,3,0,stop,0,reroll triple,-0.64
+triple,snake,snake,snake,2,0,stop,0,reroll triple,-0.64
+triple,snake,snake,snake,1,0,stop,0,reroll triple,-0.64
+triple,snake,snake,crown,5,0,stop,0,reroll crown,-0.558
+triple,snake,snake,crown,4,0,stop,0,reroll crown,-0.604
+triple,snake,snake,crown,3,0,stop,0,reroll crown,-0.655
+triple,snake,snake,crown,2,0,stop,0,reroll triple,-0.76
+triple,snake,snake,crown,1,0,stop,0,reroll triple,-0.76
+triple,snake,snake,net,5,6,reroll triple,6.0,stop,6
+triple,snake,snake,net,4,6,reroll triple,6.0,stop,6
+triple,snake,snake,net,3,6,reroll triple,6.0,stop,6
+triple,snake,snake,net,2,6,reroll triple,6.0,stop,6
+triple,snake,snake,net,1,6,reroll triple,6.0,stop,6
+triple,snake,snake,clover,5,0,reroll snake,12.031,reroll triple,11.769
+triple,snake,snake,clover,4,0,reroll snake,11.156,reroll triple,10.744
+triple,snake,snake,clover,3,0,reroll snake,10.376,reroll triple,8.155
+triple,snake,snake,clover,2,0,reroll snake,8.574,stop,0
+triple,snake,snake,clover,1,0,stop,0,reroll triple,-0.36
+triple,snake,crown,crown,5,0,reroll triple,2.144,reroll snake,1.981
+triple,snake,crown,crown,4,0,reroll triple,1.049,reroll snake,0.9
+triple,snake,crown,crown,3,0,reroll triple,0.305,reroll snake,0.196
+triple,snake,crown,crown,2,0,stop,0,reroll triple,-0.221
+triple,snake,crown,crown,1,0,stop,0,reroll triple,-0.88
+triple,snake,crown,net,5,3,stop,3,reroll triple,2.837
+triple,snake,crown,net,4,3,stop,3,reroll triple,2.813
+triple,snake,crown,net,3,3,stop,3,reroll triple,2.784
+triple,snake,crown,net,2,3,stop,3,reroll triple,2.747
+triple,snake,crown,net,1,3,stop,3,reroll triple,2.7
+triple,snake,crown,clover,5,0,reroll crown,12.031,reroll snake,11.934
+triple,snake,crown,clover,4,0,reroll crown,11.156,reroll snake,11.051
+triple,snake,crown,clover,3,0,reroll snake,10.39,reroll crown,10.376
+triple,snake,crown,clover,2,0,reroll snake,10.026,reroll crown,8.574
+triple,snake,crown,clover,1,0,reroll snake,9.1,stop,0
+triple,snake,net,net,5,3,stop,3,reroll triple,2.837
+triple,snake,net,net,4,3,stop,3,reroll triple,2.813
+triple,snake,net,net,3,3,stop,3,reroll triple,2.784
+triple,snake,net,net,2,3,stop,3,reroll triple,2.747
+triple,snake,net,net,1,3,stop,3,reroll triple,2.7
+triple,snake,net,clover,5,13,reroll triple,15.356,reroll snake,13.222
+triple,snake,net,clover,4,13,reroll triple,15.042,stop,13
+triple,snake,net,clover,3,13,reroll triple,14.69,stop,13
+triple,snake,net,clover,2,13,reroll triple,14.253,stop,13
+triple,snake,net,clover,1,13,reroll triple,13.7,stop,13
+triple,snake,clover,clover,5,0,reroll snake,25.573,reroll triple,25.571
+triple,snake,clover,clover,4,0,reroll snake,23.958,reroll triple,23.934
+triple,snake,clover,clover,3,0,reroll snake,22.438,reroll triple,22.197
+triple,snake,clover,clover,2,0,reroll snake,21.066,reroll triple,18.456
+triple,snake,clover,clover,1,0,reroll snake,19.1,stop,0
+triple,crown,crown,crown,5,0,reroll triple,29.925,reroll crown,1.981
+triple,crown,crown,crown,4,0,reroll triple,24.918,reroll crown,0.9
+triple,crown,crown,crown,3,0,reroll triple,19.476,reroll crown,0.196
+triple,crown,crown,crown,2,0,reroll triple,13.561,stop,0
+triple,crown,crown,crown,1,0,reroll triple,7.1,stop,0
+triple,crown,crown,net,5,0,reroll triple,2.531,reroll net,1.981
+triple,crown,crown,net,4,0,reroll triple,1.375,reroll net,0.9
+triple,crown,crown,net,3,0,reroll triple,0.495,reroll net,0.196
+triple,crown,crown,net,2,0,stop,0,reroll triple,-0.028
+triple,crown,crown,net,1,0,stop,0,reroll triple,-0.6
+triple,crown,crown,clover,5,10,reroll triple,13.149,reroll crown,11.934
+triple,crown,crown,clover,4,10,reroll triple,11.665,reroll crown,11.051
+triple,crown,crown,clover,3,10,reroll triple,10.574,reroll crown,10.39
+triple,crown,crown,clover,2,10,reroll triple,10.026,reroll crown,10.026
+triple,crown,crown,clover,1,10,stop,10,reroll triple,9.1
+triple,crown,net,net,5,0,stop,0,reroll net,-0.261
+triple,crown,net,net,4,0,stop,0,reroll net,-0.418
+triple,crown,net,net,3,0,stop,0,reroll crown,-0.527
+triple,crown,net,net,2,0,stop,0,reroll crown,-0.566
+triple,crown,net,net,1,0,stop,0,reroll triple,-0.6
+triple,crown,net,clover,5,10,reroll crown,13.222,reroll triple,13.169
+triple,crown,net,clover,4,10,reroll crown,12.411,reroll triple,12.382
+triple,crown,net,clover,3,10,reroll crown,11.65,reroll triple,11.647
+triple,crown,net,clover,2,10,reroll triple,10.98,reroll crown,10.98
+triple,crown,net,clover,1,10,reroll triple,10.4,reroll crown,10.4
+triple,crown,clover,clover,5,20,reroll triple,25.573,reroll crown,25.573
+triple,crown,clover,clover,4,20,reroll triple,23.958,reroll crown,23.958
+triple,crown,clover,clover,3,20,reroll triple,22.438,reroll crown,22.438
+triple,crown,clover,clover,2,20,reroll triple,21.066,reroll crown,21.066
+triple,crown,clover,clover,1,20,stop,20,reroll triple,19.1
+triple,net,net,net,5,0,stop,0,reroll net,-0.372
+triple,net,net,net,4,0,stop,0,reroll net,-0.458
+triple,net,net,net,3,0,stop,0,reroll net,-0.527
+triple,net,net,net,2,0,stop,0,reroll net,-0.566
+triple,net,net,net,1,0,stop,0,reroll triple,-0.6
+triple,net,net,clover,5,10,reroll net,13.222,reroll triple,13.169
+triple,net,net,clover,4,10,reroll net,12.411,reroll triple,12.382
+triple,net,net,clover,3,10,reroll net,11.65,reroll triple,11.647
+triple,net,net,clover,2,10,reroll triple,10.98,reroll net,10.98
+triple,net,net,clover,1,10,reroll triple,10.4,reroll net,10.4
+triple,net,clover,clover,5,20,reroll triple,26.493,reroll net,25.573
+triple,net,clover,clover,4,20,reroll triple,25.04,reroll net,23.958
+triple,net,clover,clover,3,20,reroll triple,23.712,reroll net,22.438
+triple,net,clover,clover,2,20,reroll triple,22.506,reroll net,21.066
+triple,net,clover,clover,1,20,reroll triple,21.4,stop,20
+triple,clover,clover,clover,5,30,reroll triple,37.049,stop,30
+triple,clover,clover,clover,4,30,reroll triple,35.561,stop,30
+triple,clover,clover,clover,3,30,reroll triple,33.889,stop,30
+triple,clover,clover,clover,2,30,reroll triple,32.01,stop,30
+triple,clover,clover,clover,1,30,stop,30,reroll triple,29.1
+2x,2x,2x,2x,5,0,stop,0,reroll 2x,-0.06
+2x,2x,2x,2x,4,0,stop,0,reroll 2x,-0.134
+2x,2x,2x,2x,3,0,stop,0,reroll 2x,-0.155
+2x,2x,2x,2x,2,0,stop,0,reroll 2x,-0.176
+2x,2x,2x,2x,1,0,stop,0,reroll 2x,-0.2
+2x,2x,2x,snake,5,0,reroll 2x,0.026,stop,0
+2x,2x,2x,snake,4,0,stop,0,reroll 2x,-0.056
+2x,2x,2x,snake,3,0,stop,0,reroll 2x,-0.087
+2x,2x,2x,snake,2,0,stop,0,reroll 2x,-0.126
+2x,2x,2x,snake,1,0,stop,0,reroll snake,-0.2
+2x,2x,2x,crown,5,0,stop,0,reroll crown,-0.06
+2x,2x,2x,crown,4,0,stop,0,reroll crown,-0.134
+2x,2x,2x,crown,3,0,stop,0,reroll crown,-0.155
+2x,2x,2x,crown,2,0,stop,0,reroll crown,-0.176
+2x,2x,2x,crown,1,0,stop,0,reroll crown,-0.2
+2x,2x,2x,net,5,0,reroll 2x,2.583,stop,0
+2x,2x,2x,net,4,0,reroll 2x,2.126,stop,0
+2x,2x,2x,net,3,0,reroll 2x,1.643,stop,0
+2x,2x,2x,net,2,0,reroll 2x,1.134,stop,0
+2x,2x,2x,net,1,0,reroll 2x,0.6,stop,0
+2x,2x,2x,clover,5,80,stop,80,reroll 2x,51.474
+2x,2x,2x,clover,4,80,stop,80,reroll 2x,49.072
+2x,2x,2x,clover,3,80,stop,80,reroll 2x,46.373
+2x,2x,2x,clover,2,80,stop,80,reroll 2x,43.34
+2x,2x,2x,clover,1,80,stop,80,reroll 2x,39.4
+2x,2x,snake,snake,5,0,reroll snake,0.026,stop,0
+2x,2x,snake,snake,4,0,stop,0,reroll snake,-0.056
+2x,2x,snake,snake,3,0,stop,0,reroll snake,-0.087
+2x,2x,snake,snake,2,0,stop,0,reroll snake,-0.126
+2x,2x,snake,snake,1,0,stop,0,reroll 2x,-0.52
+2x,2x,snake,crown,5,0,reroll crown,0.026,stop,0
+2x,2x,snake,crown,4,0,stop,0,reroll crown,-0.056
+2x,2x,snake,crown,3,0,stop,0,reroll crown,-0.087
+2x,2x,snake,crown,2,0,stop,0,reroll crown,-0.126
+2x,2x,snake,crown,1,0,stop,0,reroll crown,-0.52
+2x,2x,snake,net,5,12,stop,12,reroll 2x,7.321
+2x,2x,snake,net,4,12,stop,12,reroll 2x,7.163
+2x,2x,snake,net,3,12,stop,12,reroll 2x,6.966
+2x,2x,snake,net,2,12,stop,12,reroll 2x,6.716
+2x,2x,snake,net,1,12,stop,12,reroll 2x,6.4
+2x,2x,snake,clover,5,0,reroll snake,51.474,reroll 2x,26.202
+2x,2x,snake,clover,4,0,reroll snake,49.072,reroll 2x,24.425
+2x,2x,snake,clover,3,0,reroll snake,46.373,reroll 2x,22.577
+2x,2x,snake,clover,2,0,reroll snake,43.34,reroll 2x,18.776
+2x,2x,snake,clover,1,0,reroll snake,39.4,reroll 2x,0.04
+2x,2x,crown,crown,5,0,reroll 2x,2.218,stop,0
+2x,2x,crown,crown,4,0,reroll 2x,1.064,stop,0
+2x,2x,crown,crown,3,0,reroll 2x,0.297,stop,0
+2x,2x,crown,crown,2,0,stop,0,reroll 2x,-0.232
+2x,2x,crown,crown,1,0,stop,0,reroll crown,-0.6
+2x,2x,crown,net,5,0,reroll crown,2.583,reroll 2x,0.811
+2x,2x,crown,net,4,0,reroll crown,2.126,reroll 2x,0.391
+2x,2x,crown,net,3,0,reroll crown,1.643,reroll 2x,0.084
+2x,2x,crown,net,2,0,reroll crown,1.134,stop,0
+2x,2x,crown,net,1,0,reroll crown,0.6,stop,0
+2x,2x,crown,clover,5,40,reroll crown,51.474,stop,40
+2x,2x,crown,clover,4,40,reroll crown,49.072,stop,40
+2x,2x,crown,clover,3,40,reroll crown,46.373,stop,40
+2x,2x,crown,clover,2,40,reroll crown,43.34,stop,40
+2x,2x,crown,clover,1,40,stop,40,reroll crown,39.4
+2x,2x,net,net,5,0,reroll net,2.583,reroll 2x,0.722
+2x,2x,net,net,4,0,reroll net,2.126,reroll 2x,0.358
+2x,2x,net,net,3,0,reroll net,1.643,reroll 2x,0.084
+2x,2x,net,net,2,0,reroll net,1.134,stop,0
+2x,2x,net,net,1,0,reroll net,0.6,stop,0
+2x,2x,net,clover,5,40,reroll net,51.474,stop,40
+2x,2x,net,clover,4,40,reroll net,49.072,stop,40
+2x,2x,net,clover,3,40,reroll net,46.373,stop,40
+2x,2x,net,clover,2,40,reroll net,43.34,stop,40
+2x,2x,net,clover,1,40,stop,40,reroll net,39.4
+2x,2x,clover,clover,5,80,stop,80,reroll clover,51.474
+2x,2x,clover,clover,4,80,stop,80,reroll clover,49.072
+2x,2x,clover,clover,3,80,stop,80,reroll clover,46.373
+2x,2x,clover,clover,2,80,stop,80,reroll clover,43.34
+2x,2x,clover,clover,1,80,stop,80,reroll clover,39.4
+2x,snake,snake,snake,5,0,stop,0,reroll snake,-0.228
+2x,snake,snake,snake,4,0,stop,0,reroll snake,-0.294
+2x,snake,snake,snake,3,0,stop,0,reroll snake,-0.332
+2x,snake,snake,snake,2,0,stop,0,reroll snake,-0.52
+2x,snake,snake,snake,1,0,stop,0,reroll snake,-0.52
+2x,snake,snake,crown,5,0,stop,0,reroll crown,-0.228
+2x,snake,snake,crown,4,0,stop,0,reroll crown,-0.294
+2x,snake,snake,crown,3,0,stop,0,reroll crown,-0.332
+2x,snake,snake,crown,2,0,stop,0,reroll crown,-0.52
+2x,snake,snake,crown,1,0,stop,0,reroll crown,-0.52
+2x,snake,snake,net,5,12,stop,12,reroll snake,7.321
+2x,snake,snake,net,4,12,stop,12,reroll snake,7.163
+2x,snake,snake,net,3,12,stop,12,reroll snake,6.966
+2x,snake,snake,net,2,12,stop,12,reroll snake,6.716
+2x,snake,snake,net,1,12,stop,12,reroll snake,6.4
+2x,snake,snake,clover,5,0,reroll snake,26.202,reroll 2x,11.769
+2x,snake,snake,clover,4,0,reroll snake,24.425,reroll 2x,10.744
+2x,snake,snake,clover,3,0,reroll snake,22.577,reroll 2x,8.155
+2x,snake,snake,clover,2,0,reroll snake,18.776,stop,0
+2x,snake,snake,clover,1,0,reroll snake,0.04,stop,0
+2x,snake,crown,crown,5,0,reroll snake,2.218,reroll 2x,2.144
+2x,snake,crown,crown,4,0,reroll snake,1.064,reroll 2x,1.049
+2x,snake,crown,crown,3,0,reroll 2x,0.305,reroll snake,0.297
+2x,snake,crown,crown,2,0,stop,0,reroll 2x,-0.221
+2x,snake,crown,crown,1,0,stop,0,reroll crown,-0.76
+2x,snake,crown,net,5,6,reroll crown,7.321,stop,6
+2x,snake,crown,net,4,6,reroll crown,7.163,stop,6
+2x,snake,crown,net,3,6,reroll crown,6.966,stop,6
+2x,snake,crown,net,2,6,reroll crown,6.716,stop,6
+2x,snake,crown,net,1,6,reroll crown,6.4,stop,6
+2x,snake,crown,clover,5,0,reroll crown,26.202,reroll snake,26.174
+2x,snake,crown,clover,4,0,reroll crown,24.425,reroll snake,24.387
+2x,snake,crown,clover,3,0,reroll snake,22.707,reroll crown,22.577
+2x,snake,crown,clover,2,0,reroll snake,21.192,reroll crown,18.776
+2x,snake,crown,clover,1,0,reroll snake,19.2,reroll crown,0.04
+2x,snake,net,net,5,6,reroll net,7.321,stop,6
+2x,snake,net,net,4,6,reroll net,7.163,stop,6
+2x,snake,net,net,3,6,reroll net,6.966,stop,6
+2x,snake,net,net,2,6,reroll net,6.716,stop,6
+2x,snake,net,net,1,6,reroll net,6.4,stop,6
+2x,snake,net,clover,5,26,reroll snake,27.727,reroll net,26.202
+2x,snake,net,clover,4,26,reroll snake,26.218,stop,26
+2x,snake,net,clover,3,26,stop,26,reroll snake,24.711
+2x,snake,net,clover,2,26,stop,26,reroll snake,23.222
+2x,snake,net,clover,1,26,stop,26,reroll snake,21.8
+2x,snake,clover,clover,5,0,reroll snake,50.782,reroll clover,26.202
+2x,snake,clover,clover,4,0,reroll snake,48.519,reroll clover,24.425
+2x,snake,clover,clover,3,0,reroll snake,45.977,reroll clover,22.577
+2x,snake,clover,clover,2,0,reroll snake,43.12,reroll clover,18.776
+2x,snake,clover,clover,1,0,reroll snake,39.2,reroll clover,0.04
+2x,crown,crown,crown,5,0,reroll 2x,29.925,reroll crown,2.218
+2x,crown,crown,crown,4,0,reroll 2x,24.918,reroll crown,1.064
+2x,crown,crown,crown,3,0,reroll 2x,19.476,reroll crown,0.297
+2x,crown,crown,crown,2,0,reroll 2x,13.561,stop,0
+2x,crown,crown,crown,1,0,reroll 2x,7.1,stop,0
+2x,crown,crown,net,5,0,reroll 2x,2.531,reroll net,2.218
+2x,crown,crown,net,4,0,reroll 2x,1.375,reroll net,1.064
+2x,crown,crown,net,3,0,reroll 2x,0.495,reroll net,0.297
+2x,crown,crown,net,2,0,stop,0,reroll 2x,-0.028
+2x,crown,crown,net,1,0,stop,0,reroll crown,-0.2
+2x,crown,crown,clover,5,20,reroll crown,26.174,stop,20
+2x,crown,crown,clover,4,20,reroll crown,24.387,stop,20
+2x,crown,crown,clover,3,20,reroll crown,22.707,stop,20
+2x,crown,crown,clover,2,20,reroll crown,21.192,stop,20
+2x,crown,crown,clover,1,20,stop,20,reroll crown,19.2
+2x,crown,net,net,5,0,reroll net,0.811,reroll crown,0.722
+2x,crown,net,net,4,0,reroll net,0.391,reroll crown,0.358
+2x,crown,net,net,3,0,reroll crown,0.084,reroll net,0.084
+2x,crown,net,net,2,0,stop,0,reroll crown,-0.082
+2x,crown,net,net,1,0,stop,0,reroll crown,-0.2
+2x,crown,net,clover,5,20,reroll crown,27.727,reroll net,26.174
+2x,crown,net,clover,4,20,reroll crown,26.218,reroll net,24.387
+2x,crown,net,clover,3,20,reroll crown,24.711,reroll net,22.707
+2x,crown,net,clover,2,20,reroll crown,23.222,reroll net,21.192
+2x,crown,net,clover,1,20,reroll crown,21.8,stop,20
+2x,crown,clover,clover,5,40,reroll crown,50.782,stop,40
+2x,crown,clover,clover,4,40,reroll crown,48.519,stop,40
+2x,crown,clover,clover,3,40,reroll crown,45.977,stop,40
+2x,crown,clover,clover,2,40,reroll crown,43.12,stop,40
+2x,crown,clover,clover,1,40,stop,40,reroll crown,39.2
+2x,net,net,net,5,0,reroll net,0.722,stop,0
+2x,net,net,net,4,0,reroll net,0.358,stop,0
+2x,net,net,net,3,0,reroll net,0.084,stop,0
+2x,net,net,net,2,0,stop,0,reroll net,-0.082
+2x,net,net,net,1,0,stop,0,reroll net,-0.2
+2x,net,net,clover,5,20,reroll net,27.727,stop,20
+2x,net,net,clover,4,20,reroll net,26.218,stop,20
+2x,net,net,clover,3,20,reroll net,24.711,stop,20
+2x,net,net,clover,2,20,reroll net,23.222,stop,20
+2x,net,net,clover,1,20,reroll net,21.8,stop,20
+2x,net,clover,clover,5,40,reroll net,50.782,stop,40
+2x,net,clover,clover,4,40,reroll net,48.519,stop,40
+2x,net,clover,clover,3,40,reroll net,45.977,stop,40
+2x,net,clover,clover,2,40,reroll net,43.12,stop,40
+2x,net,clover,clover,1,40,stop,40,reroll net,39.2
+2x,clover,clover,clover,5,60,stop,60,reroll clover,50.782
+2x,clover,clover,clover,4,60,stop,60,reroll clover,48.519
+2x,clover,clover,clover,3,60,stop,60,reroll clover,45.977
+2x,clover,clover,clover,2,60,stop,60,reroll clover,43.12
+2x,clover,clover,clover,1,60,stop,60,reroll clover,39.2
+snake,snake,snake,snake,5,0,stop,0,reroll snake,-0.533
+snake,snake,snake,snake,4,0,stop,0,reroll snake,-0.558
+snake,snake,snake,snake,3,0,stop,0,reroll snake,-0.64
+snake,snake,snake,snake,2,0,stop,0,reroll snake,-0.64
+snake,snake,snake,snake,1,0,stop,0,reroll snake,-0.64
+snake,snake,snake,crown,5,0,stop,0,reroll crown,-0.533
+snake,snake,snake,crown,4,0,stop,0,reroll crown,-0.558
+snake,snake,snake,crown,3,0,stop,0,reroll crown,-0.64
+snake,snake,snake,crown,2,0,stop,0,reroll crown,-0.64
+snake,snake,snake,crown,1,0,stop,0,reroll crown,-0.64
+snake,snake,snake,net,5,9,stop,9,reroll snake,6.0
+snake,snake,snake,net,4,9,stop,9,reroll snake,6.0
+snake,snake,snake,net,3,9,stop,9,reroll snake,6.0
+snake,snake,snake,net,2,9,stop,9,reroll snake,6.0
+snake,snake,snake,net,1,9,stop,9,reroll snake,6.0
+snake,snake,snake,clover,5,0,reroll snake,11.769,stop,0
+snake,snake,snake,clover,4,0,reroll snake,10.744,stop,0
+snake,snake,snake,clover,3,0,reroll snake,8.155,stop,0
+snake,snake,snake,clover,2,0,stop,0,reroll snake,-0.356
+snake,snake,snake,clover,1,0,stop,0,reroll snake,-0.36
+snake,snake,crown,crown,5,0,reroll snake,2.144,stop,0
+snake,snake,crown,crown,4,0,reroll snake,1.049,stop,0
+snake,snake,crown,crown,3,0,reroll snake,0.305,stop,0
+snake,snake,crown,crown,2,0,stop,0,reroll snake,-0.221
+snake,snake,crown,crown,1,0,stop,0,reroll crown,-0.76
+snake,snake,crown,net,5,6,reroll crown,6.0,stop,6
+snake,snake,crown,net,4,6,reroll crown,6.0,stop,6
+snake,snake,crown,net,3,6,reroll crown,6.0,stop,6
+snake,snake,crown,net,2,6,reroll crown,6.0,stop,6
+snake,snake,crown,net,1,6,reroll crown,6.0,stop,6
+snake,snake,crown,clover,5,0,reroll snake,11.815,reroll crown,11.769
+snake,snake,crown,clover,4,0,reroll snake,10.951,reroll crown,10.744
+snake,snake,crown,clover,3,0,reroll snake,10.268,reroll crown,8.155
+snake,snake,crown,clover,2,0,reroll snake,8.484,stop,0
+snake,snake,crown,clover,1,0,stop,0,reroll crown,-0.36
+snake,snake,net,net,5,6,reroll net,6.0,stop,6
+snake,snake,net,net,4,6,reroll net,6.0,stop,6
+snake,snake,net,net,3,6,reroll net,6.0,stop,6
+snake,snake,net,net,2,6,reroll net,6.0,stop,6
+snake,snake,net,net,1,6,reroll net,6.0,stop,6
+snake,snake,net,clover,5,16,stop,16,reroll snake,15.356
+snake,snake,net,clover,4,16,stop,16,reroll snake,15.042
+snake,snake,net,clover,3,16,stop,16,reroll snake,14.69
+snake,snake,net,clover,2,16,stop,16,reroll snake,14.253
+snake,snake,net,clover,1,16,stop,16,reroll snake,13.7
+snake,snake,clover,clover,5,0,reroll snake,25.571,reroll clover,11.769
+snake,snake,clover,clover,4,0,reroll snake,23.934,reroll clover,10.744
+snake,snake,clover,clover,3,0,reroll snake,22.197,reroll clover,8.155
+snake,snake,clover,clover,2,0,reroll snake,18.456,stop,0
+snake,snake,clover,clover,1,0,stop,0,reroll snake,-0.08
+snake,crown,crown,crown,5,0,reroll snake,29.925,reroll crown,2.144
+snake,crown,crown,crown,4,0,reroll snake,24.918,reroll crown,1.049
+snake,crown,crown,crown,3,0,reroll snake,19.476,reroll crown,0.305
+snake,crown,crown,crown,2,0,reroll snake,13.561,stop,0
+snake,crown,crown,crown,1,0,reroll snake,7.1,stop,0
+snake,crown,crown,net,5,3,stop,3,reroll crown,2.837
+snake,crown,crown,net,4,3,stop,3,reroll crown,2.813
+snake,crown,crown,net,3,3,stop,3,reroll crown,2.784
+snake,crown,crown,net,2,3,stop,3,reroll crown,2.747
+snake,crown,crown,net,1,3,stop,3,reroll crown,2.7
+snake,crown,crown,clover,5,0,reroll snake,13.149,reroll crown,11.815
+snake,crown,crown,clover,4,0,reroll snake,11.665,reroll crown,10.951
+snake,crown,crown,clover,3,0,reroll snake,10.574,reroll crown,10.268
+snake,crown,crown,clover,2,0,reroll snake,10.026,reroll crown,8.484
+snake,crown,crown,clover,1,0,reroll snake,9.1,stop,0
+snake,crown,net,net,5,3,stop,3,reroll crown,2.837
+snake,crown,net,net,4,3,stop,3,reroll crown,2.813
+snake,crown,net,net,3,3,stop,3,reroll crown,2.784
+snake,crown,net,net,2,3,stop,3,reroll crown,2.747
+snake,crown,net,net,1,3,stop,3,reroll crown,2.7
+snake,crown,net,clover,5,13,reroll crown,15.356,reroll snake,13.169
+snake,crown,net,clover,4,13,reroll crown,15.042,stop,13
+snake,crown,net,clover,3,13,reroll crown,14.69,stop,13
+snake,crown,net,clover,2,13,reroll crown,14.253,stop,13
+snake,crown,net,clover,1,13,reroll crown,13.7,stop,13
+snake,crown,clover,clover,5,0,reroll snake,25.573,reroll crown,25.571
+snake,crown,clover,clover,4,0,reroll snake,23.958,reroll crown,23.934
+snake,crown,clover,clover,3,0,reroll snake,22.438,reroll crown,22.197
+snake,crown,clover,clover,2,0,reroll snake,21.066,reroll crown,18.456
+snake,crown,clover,clover,1,0,reroll snake,19.1,stop,0
+snake,net,net,net,5,3,stop,3,reroll net,2.837
+snake,net,net,net,4,3,stop,3,reroll net,2.813
+snake,net,net,net,3,3,stop,3,reroll net,2.784
+snake,net,net,net,2,3,stop,3,reroll net,2.747
+snake,net,net,net,1,3,stop,3,reroll net,2.7
+snake,net,net,clover,5,13,reroll net,15.356,reroll snake,13.169
+snake,net,net,clover,4,13,reroll net,15.042,stop,13
+snake,net,net,clover,3,13,reroll net,14.69,stop,13
+snake,net,net,clover,2,13,reroll net,14.253,stop,13
+snake,net,net,clover,1,13,reroll net,13.7,stop,13
+snake,net,clover,clover,5,23,reroll snake,26.493,reroll net,25.571
+snake,net,clover,clover,4,23,reroll snake,25.04,reroll net,23.934
+snake,net,clover,clover,3,23,reroll snake,23.712,stop,23
+snake,net,clover,clover,2,23,stop,23,reroll snake,22.506
+snake,net,clover,clover,1,23,stop,23,reroll snake,21.4
+snake,clover,clover,clover,5,0,reroll snake,37.049,reroll clover,25.571
+snake,clover,clover,clover,4,0,reroll snake,35.561,reroll clover,23.934
+snake,clover,clover,clover,3,0,reroll snake,33.889,reroll clover,22.197
+snake,clover,clover,clover,2,0,reroll snake,32.01,reroll clover,18.456
+snake,clover,clover,clover,1,0,reroll snake,29.1,stop,0
+crown,crown,crown,crown,5,100,stop,100,reroll crown,29.925
+crown,crown,crown,crown,4,100,stop,100,reroll crown,24.918
+crown,crown,crown,crown,3,100,stop,100,reroll crown,19.476
+crown,crown,crown,crown,2,100,stop,100,reroll crown,13.561
+crown,crown,crown,crown,1,100,stop,100,reroll crown,7.1
+crown,crown,crown,net,5,0,reroll net,29.925,reroll crown,2.531
+crown,crown,crown,net,4,0,reroll net,24.918,reroll crown,1.375
+crown,crown,crown,net,3,0,reroll net,19.476,reroll crown,0.495
+crown,crown,crown,net,2,0,reroll net,13.561,stop,0
+crown,crown,crown,net,1,0,reroll net,7.1,stop,0
+crown,crown,crown,clover,5,10,reroll clover,29.925,reroll crown,13.149
+crown,crown,crown,clover,4,10,reroll clover,24.918,reroll crown,11.665
+crown,crown,crown,clover,3,10,reroll clover,19.476,reroll crown,10.574
+crown,crown,crown,clover,2,10,reroll clover,13.561,reroll crown,10.026
+crown,crown,crown,clover,1,10,stop,10,reroll crown,9.1
+crown,crown,net,net,5,0,reroll net,2.531,stop,0
+crown,crown,net,net,4,0,reroll net,1.375,stop,0
+crown,crown,net,net,3,0,reroll net,0.495,stop,0
+crown,crown,net,net,2,0,stop,0,reroll net,-0.028
+crown,crown,net,net,1,0,stop,0,reroll crown,-0.6
+crown,crown,net,clover,5,10,reroll crown,13.169,reroll net,13.149
+crown,crown,net,clover,4,10,reroll crown,12.382,reroll net,11.665
+crown,crown,net,clover,3,10,reroll crown,11.647,reroll net,10.574
+crown,crown,net,clover,2,10,reroll crown,10.98,reroll net,10.026
+crown,crown,net,clover,1,10,reroll crown,10.4,stop,10
+crown,crown,clover,clover,5,20,reroll crown,25.573,stop,20
+crown,crown,clover,clover,4,20,reroll crown,23.958,stop,20
+crown,crown,clover,clover,3,20,reroll crown,22.438,stop,20
+crown,crown,clover,clover,2,20,reroll crown,21.066,stop,20
+crown,crown,clover,clover,1,20,stop,20,reroll crown,19.1
+crown,net,net,net,5,0,stop,0,reroll net,-0.427
+crown,net,net,net,4,0,stop,0,reroll net,-0.536
+crown,net,net,net,3,0,stop,0,reroll crown,-0.59
+crown,net,net,net,2,0,stop,0,reroll crown,-0.596
+crown,net,net,net,1,0,stop,0,reroll crown,-0.6
+crown,net,net,clover,5,10,reroll crown,13.169,reroll net,13.169
+crown,net,net,clover,4,10,reroll crown,12.382,reroll net,12.382
+crown,net,net,clover,3,10,reroll crown,11.647,reroll net,11.647
+crown,net,net,clover,2,10,reroll crown,10.98,reroll net,10.98
+crown,net,net,clover,1,10,reroll crown,10.4,reroll net,10.4
+crown,net,clover,clover,5,20,reroll crown,26.493,reroll net,25.573
+crown,net,clover,clover,4,20,reroll crown,25.04,reroll net,23.958
+crown,net,clover,clover,3,20,reroll crown,23.712,reroll net,22.438
+crown,net,clover,clover,2,20,reroll crown,22.506,reroll net,21.066
+crown,net,clover,clover,1,20,reroll crown,21.4,stop,20
+crown,clover,clover,clover,5,30,reroll crown,37.049,stop,30
+crown,clover,clover,clover,4,30,reroll crown,35.561,stop,30
+crown,clover,clover,clover,3,30,reroll crown,33.889,stop,30
+crown,clover,clover,clover,2,30,reroll crown,32.01,stop,30
+crown,clover,clover,clover,1,30,stop,30,reroll crown,29.1
+net,net,net,net,5,0,stop,0,reroll net,-0.54
+net,net,net,net,4,0,stop,0,reroll net,-0.575
+net,net,net,net,3,0,stop,0,reroll net,-0.59
+net,net,net,net,2,0,stop,0,reroll net,-0.596
+net,net,net,net,1,0,stop,0,reroll net,-0.6
+net,net,net,clover,5,10,reroll net,13.169,stop,10
+net,net,net,clover,4,10,reroll net,12.382,stop,10
+net,net,net,clover,3,10,reroll net,11.647,stop,10
+net,net,net,clover,2,10,reroll net,10.98,stop,10
+net,net,net,clover,1,10,reroll net,10.4,stop,10
+net,net,clover,clover,5,20,reroll net,26.493,stop,20
+net,net,clover,clover,4,20,reroll net,25.04,stop,20
+net,net,clover,clover,3,20,reroll net,23.712,stop,20
+net,net,clover,clover,2,20,reroll net,22.506,stop,20
+net,net,clover,clover,1,20,reroll net,21.4,stop,20
+net,clover,clover,clover,5,30,reroll net,37.049,stop,30
+net,clover,clover,clover,4,30,reroll net,35.561,stop,30
+net,clover,clover,clover,3,30,reroll net,33.889,stop,30
+net,clover,clover,clover,2,30,reroll net,32.01,stop,30
+net,clover,clover,clover,1,30,stop,30,reroll net,29.1
+clover,clover,clover,clover,5,40,stop,40,reroll clover,37.049
+clover,clover,clover,clover,4,40,stop,40,reroll clover,35.561
+clover,clover,clover,clover,3,40,stop,40,reroll clover,33.889
+clover,clover,clover,clover,2,40,stop,40,reroll clover,32.01
+clover,clover,clover,clover,1,40,stop,40,reroll clover,29.1
