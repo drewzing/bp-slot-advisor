@@ -5,9 +5,9 @@ An unofficial best-move advisor and exact solver for the Casino room's slot mach
 Pick the symbol showing in each of the 4 slots and how many rerolls you have left. The page tells you whether to reroll a slot or cash out, what to do after the reroll lands, and how every option ranks.
 
 ## Is the machine net positive?
-Yes, if you reroll well. Here is the average payout per spin with best play, after the 1-gold spin and every reroll:
+Yes, if you reroll well. Here is the EV (expected value) per spin with best play, after the 1-gold spin and every reroll:
 
-| Rerolls per spin | Average payout per spin |
+| Rerolls per spin | EV per spin |
 |---|---|
 | 3 (the usual machine) | **+0.43** |
 | 5 | **+0.80** |
@@ -29,9 +29,9 @@ The numbers above assume the below ruleset.
 - `slot_solver.py` is the exact solver and simulator. It needs Python 3 and nothing else.
   - `python slot_solver.py` prints the headline numbers and runs a 1,000,000-spin check.
   - `python slot_solver.py crown crown crown snake 2` ranks every option for one hand with 2 rerolls left.
-  - `python slot_solver.py --machines` prints the average payout per spin for 0 to 5 rerolls.
+  - `python slot_solver.py --machines` prints the EV per spin for 0 to 5 rerolls.
   - `python slot_solver.py --csv` regenerates `slot_policy_full.csv`.
-- `slot_policy_full.csv` lists all 330 hands × 1 to 5 rerolls left: the best action, its average payout, and the runner-up.
+- `slot_policy_full.csv` lists all 330 hands × 1 to 5 rerolls left: the best action, its EV, and the runner-up.
 - `slot_strategy.md` gives the rules of thumb and key cases in prose.
 
 ## Art and affiliation

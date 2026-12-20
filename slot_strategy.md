@@ -1,7 +1,7 @@
 # Slot Machine Optimal Strategy
 
 ## Headline numbers
-| Play style | Average payout per spin (after costs) |
+| Play style | EV per spin (after costs) |
 |---|---|
 | Optimal rerolls, 3 per spin | **+0.43** |
 | Optimal rerolls, 5 per spin | **+0.80** |
@@ -18,7 +18,7 @@ Under optimal play, a spin uses 0.85 rerolls on average. Reroll mechanics change
 - 4 crowns pay 100.
 
 ## Useful Generalizations
-Each reroll costs 1 gold, so a reroll has to raise average payout by more than 1. The table below holds for almost every hand. When a case is close, check `slot_policy_full.csv`.
+Each reroll costs 1 gold, so a reroll has to raise EV by more than 1. The table below holds for almost every hand. When a case is close, check `slot_policy_full.csv`.
 1. **3 crowns: always reroll the fourth slot,** even with only 1 reroll left. The fourth slot has an 8% chance at 100 gold, so each try is worth about +7 gold. This holds even when the fourth slot is a clover paying 10, as long as 2 or more rerolls remain.
 2. **Snake killing a paying hand: reroll the snake.** Three coins plus a snake currently pays 0. Rerolling the snake gets the hand back to about 3.
 3. **Stop on any paying hand of 3 to 6 gold.** Three coins plus a blank, four coins, three coins plus a 2x, and three triples plus a 2x are all stops. Rerolling can't add enough to cover the 1 gold cost.
@@ -41,7 +41,7 @@ Yes, with 2 or more rerolls left. Each 2x doubles the clover's 10. Reroll a fill
 | clover snake blank blank | reroll snake (10.29) | reroll snake (10.03) | reroll snake (9.10) |
 
 ## Key cases
-EV is the average payout collected from this point, after subtracting future reroll costs.
+EV (expected value) is the average gold collected from this point, after subtracting future reroll costs.
 
 | Hand | 3 rerolls left | 2 left | 1 left |
 |---|---|---|---|
