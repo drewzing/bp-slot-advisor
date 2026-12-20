@@ -21,7 +21,7 @@ Under optimal play, a spin uses 0.85 rerolls on average. Reroll mechanics change
 Each reroll costs 1 gold, so a reroll has to raise EV by more than 1. The table below holds for almost every hand. When a case is close, check `slot_policy_full.csv`.
 1. **3 crowns: always reroll the fourth slot,** even with only 1 reroll left. The fourth slot has an 8% chance at 100 gold, so each try is worth about +7 gold. This holds even when the fourth slot is a clover paying 10, as long as 2 or more rerolls remain.
 2. **Snake killing a paying hand: reroll the snake.** Three coins plus a snake currently pays 0. Rerolling the snake gets the hand back to about 3.
-3. **Stop on any paying hand of 3 to 6 gold.** Three coins plus a blank, four coins, three coins plus a 2x, and three triples plus a 2x are all stops. Rerolling can't add enough to cover the 1 gold cost.
+3. **Stop on any paying hand of 3 to 6 gold.** Three coins plus a blank, four coins, three coins plus a 2x, and three triples plus a 2x are all stops. The EV of a reroll doesn't cover its cost.
 4. **Three triple coins (9 gold): reroll the fourth slot with 2 or more rerolls left. Stop with 1 left.** That is a 10% chance at 15 and a 10% chance at 18.
 5. **Clover in hand: reroll filler for a 2x or second clover with 2 or more rerolls left. Cash out with 1 left.** See "Clover: reroll for 2x?" below.
 6. **With a net, a snake helps.** In coin, blank, 2x, net, the best play rerolls the blank to chase a snake, since a netted snake with 2x pays 6.
