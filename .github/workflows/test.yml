@@ -1,0 +1,21 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: The CSV is what slot_solver.py writes
+        run: |
+          python3 slot_solver.py --csv fresh.csv
+          diff --strip-trailing-cr slot_policy_full.csv fresh.csv
+      - name: The page matches the CSV, and counts only what it should
+        run: node --test
