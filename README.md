@@ -33,9 +33,19 @@ The numbers above assume the below ruleset.
   - `python slot_solver.py --csv` regenerates `slot_policy_full.csv`.
 - `slot_policy_full.csv` lists all 330 hands × 1 to 5 rerolls left: the best action, its EV, and the runner-up.
 - `slot_strategy.md` gives the rules of thumb and key cases in prose.
+- `preview.png` is the image shown when the page is linked.
+- `tests/` checks that the page and the CSV agree, and what the page counts. Run `node --test` (Node only, no packages). GitHub runs it on every pull request and push to `main`, and checks that the CSV is what the solver writes.
+
+## Usage counts
+The public page counts visits and four actions with [GoatCounter](https://www.goatcounter.com): opening the advisor, picking a symbol, spending a reroll, and choosing 4 or 5 rerolls. A visit includes the site it came from (`https://www.reddit.com`, not the full address). It sets no cookies and never sends the hand. The GoatCounter site is shared with other projects, so action names start with `slots:`.
+
+Nothing is sent from a copy at any other address or on disk, or when the browser sends Do Not Track or Global Privacy Control. To turn counting off, empty `SITE` in `index.html`.
+
+## Undoing a bad release
+GitHub Pages publishes `main`. Run `git revert <commit>` and push; the old page is back within minutes.
 
 ## Art and affiliation
-This is a fan-made tool. It is not affiliated with or endorsed by Dogubomb or Raw Fury. The symbol artwork embedded in `index.html` is from *Blue Prince* and belongs to its owners. It is used here only to identify the symbols, and it is **not** covered by this repository's license. If you hold the rights and want it removed, open an issue and it will come down.
+This is a fan-made tool. It is not affiliated with or endorsed by Dogubomb or Raw Fury. The symbol artwork embedded in `index.html` and shown in `preview.png` is from *Blue Prince* and belongs to its owners. It is used here only to identify the symbols, and it is **not** covered by this repository's license. If you hold the rights and want it removed, open an issue and it will come down.
 
 ## License
-The code and text are MIT licensed; see [LICENSE](LICENSE). The game artwork is excluded, as described above.
+The code and text are MIT licensed; see [LICENSE](LICENSE). The game artwork is excluded, as described above. The embedded Lexend Deca font is under the SIL Open Font License; see [OFL.txt](OFL.txt).
