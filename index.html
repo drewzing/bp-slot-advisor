@@ -339,9 +339,9 @@ function spinEV(maxRerolls) {
 // ---------- Usage counts ----------
 // Sent to GoatCounter. Only a visit and the names below can be sent, so the hand
 // never leaves the page. A copy on any other address, or on disk, sends nothing. No cookies.
-const SITE = ""; // the GoatCounter site name; empty sends nothing
+const SITE = "drewzing"; // the GoatCounter site, shared with other projects, so names start "slots:"; empty sends nothing
 const HOST = "drewzing.github.io";
-const COUNT_NAMES = new Set(["advisor opened", "symbol picked", "reroll spent", "rerolls: 4 or 5"]);
+const COUNT_NAMES = new Set(["slots: advisor opened", "slots: symbol picked", "slots: reroll spent", "slots: rerolls: 4 or 5"]);
 
 // Where a visitor came from: the site's origin only, and nothing for links within HOST.
 function cameFrom(referrer) {
@@ -392,7 +392,7 @@ for (let i = 0; i < 4; i++) {
   const pk = d.querySelector(".picker");
   pk.addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
-    state.hand[i] = b.dataset.sym; render(); count("symbol picked");
+    state.hand[i] = b.dataset.sym; render(); count("slots: symbol picked");
   });
   reelsEl.appendChild(d);
   faces.push(d.querySelector(".face")); names.push(d.querySelector(".face-name"));
@@ -401,7 +401,7 @@ for (let i = 0; i < 4; i++) {
 const rrEl = document.getElementById("rerolls");
 const rrBtns = [1, 2, 3, 4, 5].map(n => {
   const b = document.createElement("button"); b.type = "button"; b.textContent = n;
-  b.addEventListener("click", () => { state.rerolls = n; render(); if (n > 3) count("rerolls: 4 or 5"); });
+  b.addEventListener("click", () => { state.rerolls = n; render(); if (n > 3) count("slots: rerolls: 4 or 5"); });
   rrEl.appendChild(b); return b;
 });
 document.getElementById("reset").addEventListener("click", () => {
@@ -414,7 +414,7 @@ document.getElementById("apply").addEventListener("click", () => {
   state.rerolls -= 1;
   render();
   pickers[t].querySelector("button").focus();
-  count("reroll spent");
+  count("slots: reroll spent");
 });
 
 function render() {
@@ -503,7 +503,7 @@ const updateJump = () => {
 };
 const tabFromHash = () => (location.hash === "#advisor" || location.hash === "#verdict") ? "advisor" : "home";
 function showTab(name, push) {
-  if (name === "advisor") count("advisor opened");
+  if (name === "advisor") count("slots: advisor opened");
   tabs.forEach(t => {
     const on = t.dataset.tab === name;
     t.setAttribute("aria-selected", String(on));

@@ -37,9 +37,9 @@ The numbers above assume the below ruleset.
 - `tests/` checks that the page and the CSV agree, and what the page counts. Run `node --test` (Node only, no packages). GitHub runs it on every pull request and push to `main`, and checks that the CSV is what the solver writes.
 
 ## Usage counts
-The public page can count visits and four actions with [GoatCounter](https://www.goatcounter.com): opening the advisor, picking a symbol, spending a reroll, and choosing 4 or 5 rerolls. A visit includes the site it came from (`https://www.reddit.com`, not the full address). It sets no cookies and never sends the hand.
+The public page counts visits and four actions with [GoatCounter](https://www.goatcounter.com): opening the advisor, picking a symbol, spending a reroll, and choosing 4 or 5 rerolls. A visit includes the site it came from (`https://www.reddit.com`, not the full address). It sets no cookies and never sends the hand. The GoatCounter site is shared with other projects, so action names start with `slots:`.
 
-Nothing is sent while `SITE` in `index.html` is empty, from a copy at any other address or on disk, or when the browser sends Do Not Track or Global Privacy Control.
+Nothing is sent from a copy at any other address or on disk, or when the browser sends Do Not Track or Global Privacy Control. To turn counting off, empty `SITE` in `index.html`.
 
 ## Undoing a bad release
 GitHub Pages publishes `main`. Run `git revert <commit>` and push; the old page is back within minutes.

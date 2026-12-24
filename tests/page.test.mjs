@@ -77,7 +77,7 @@ test("nothing is sent off the public page, unconfigured, automated, or opted out
   for (const o of [{ hostname: "" }, { hostname: "localhost" }, { hostname: "fork.github.io" }, { site: "" },
     { navigator: { webdriver: true } }, { navigator: { globalPrivacyControl: true } }, { navigator: { doNotTrack: "1" } }]) {
     const p = load(o);
-    p.count(); p.count("symbol picked");
+    p.count(); p.count("slots: symbol picked");
     assert.equal(p.sent.length, 0, JSON.stringify(o));
   }
 });
